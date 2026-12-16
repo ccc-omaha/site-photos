@@ -1,0 +1,24 @@
+name: Prepare launch photos
+on:
+  workflow_dispatch:
+  push:
+    paths: [launch.json, scripts/prepare.py, .github/workflows/launch.yml]
+permissions:
+  contents: write
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install "opencv-python-headless<5" numpy pillow pillow-avif-plugin
+      - run: curl -sSL -o face_detection_yunet_2023mar.onnx https://media.githubusercontent.com/media/opencv/opencv_zoo/main/models/face_detection_yunet/face_detection_yunet_2023mar.onnx
+      - run: python scripts/prepare.py
+      - name: Commit results
+        run: |
+          git config user.name "site-photos bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add out
+          git commit -m "Prepared launch photos" || echo "nothing to commit"
+          git push

@@ -1,0 +1,435 @@
+[
+ {
+  "key": "hero",
+  "title": "This Week's Message",
+  "where": "Home hero, also the Next Steps \"Get Baptized\" card",
+  "keep": true,
+  "width": 2000
+ },
+ {
+  "key": "p01",
+  "title": "Panel 01",
+  "where": "Home and About, \"We are all for Jesus\" panel",
+  "keep": false,
+  "width": 2000,
+  "smugmug": "https://photos.smugmug.com/2026/EVENTS/July-Worship-Night/i-Hrjb58d/0/MfftLh2RwhVNPtdZftzqf6X85GSDndW2ZG7tLSMpc/L/JB200933-L.jpg",
+  "page": "https://cccomaha.smugmug.com/2026/EVENTS/July-Worship-Night/i-Hrjb58d",
+  "alt": "Congregation in worship, low light",
+  "gallery": "July Worship Night"
+ },
+ {
+  "key": "p02",
+  "title": "Panel 02",
+  "where": "Home and About, \"We are all for Jesus\" panel",
+  "keep": false,
+  "width": 2000,
+  "smugmug": "https://photos.smugmug.com/2026/SUNDAYS/December-6/i-fRnV5M7/0/KNrp7mVtMV9HngdvxQtSHfhJkhnQZfHGdgcvQkcSh/L/JB202328-L.jpg",
+  "page": "https://cccomaha.smugmug.com/2026/SUNDAYS/December-6/i-fRnV5M7",
+  "alt": "Vocalist in red, close",
+  "gallery": "Sunday, Dec 6"
+ },
+ {
+  "key": "p03",
+  "title": "Panel 03",
+  "where": "Home and About, \"We are all for Jesus\" panel",
+  "keep": false,
+  "width": 2000,
+  "smugmug": "https://photos.smugmug.com/2025/Youth-Ministry/Fall-Retreat-2025/i-QPVxGZS/0/NSjzKg3qSDmWbdHXBfPSn5tMt9LtP5Q5pCJP6Z337/XL/SOH01540-XL.jpg",
+  "page": "https://cccomaha.smugmug.com/2025/Youth-Ministry/Fall-Retreat-2025/i-QPVxGZS",
+  "alt": "Student leading students in worship",
+  "gallery": "Fall Retreat 2025"
+ },
+ {
+  "key": "p04",
+  "title": "Panel 04",
+  "where": "Home and About, \"We are all for Jesus\" panel",
+  "keep": false,
+  "width": 2000,
+  "smugmug": "https://photos.smugmug.com/2026/SUNDAYS/November-15/i-LqBwn62/0/NGm2VMBRzcVgLgrbF4vLVDXn5QZnjPGjhBwtrKghN/L/JB209589-L.jpg",
+  "page": "https://cccomaha.smugmug.com/2026/SUNDAYS/November-15/i-LqBwn62",
+  "alt": "Three friends, arms around each other",
+  "gallery": "Sunday, Nov 15"
+ },
+ {
+  "key": "p05",
+  "title": "Panel 05",
+  "where": "Home and About, \"We are all for Jesus\" panel",
+  "keep": false,
+  "width": 2000,
+  "smugmug": "https://photos.smugmug.com/2026/SUNDAYS/December-6/i-wXC2tFm/0/NHkdHDBJpHhBmphpNTRtHhPt2fjPjMX3sp9ws5zrw/XL/JB202622-XL.jpg",
+  "page": "https://cccomaha.smugmug.com/2026/SUNDAYS/December-6/i-wXC2tFm",
+  "alt": "Prayer wall, crowd reaching up",
+  "gallery": "Sunday, Dec 6"
+ },
+ {
+  "key": "p06",
+  "title": "Panel 06",
+  "where": "Home and About, \"We are all for Jesus\" panel",
+  "keep": false,
+  "width": 2000,
+  "smugmug": "https://photos.smugmug.com/2026/SUNDAYS/December-6/i-mnLp9kD/0/KptdL3qwT5DXBMJJHLTbmtKnL8mTcV3GHf797stc6/XL/JB202459-XL.jpg",
+  "page": "https://cccomaha.smugmug.com/2026/SUNDAYS/December-6/i-mnLp9kD",
+  "alt": "Teaching, Christmas set behind",
+  "gallery": "Sunday, Dec 6"
+ },
+ {
+  "key": "p07",
+  "title": "Panel 07",
+  "where": "Home and About, \"We are all for Jesus\" panel",
+  "keep": false,
+  "width": 2000,
+  "smugmug": "https://photos.smugmug.com/2026/SUNDAYS/November-15/i-mcsVTnc/0/LzvmKRt8t6zm4JvrkRp6H3HTZccQp2wDpdxhL2hvp/L/JB209595-L.jpg",
+  "page": "https://cccomaha.smugmug.com/2026/SUNDAYS/November-15/i-mcsVTnc",
+  "alt": "Three friends smiling together",
+  "gallery": "Sunday, Nov 15"
+ },
+ {
+  "key": "p08",
+  "title": "Panel 08",
+  "where": "Home and About, \"We are all for Jesus\" panel",
+  "keep": false,
+  "width": 2000,
+  "smugmug": "https://photos.smugmug.com/2026/EVENTS/July-Worship-Night/i-qzbVNtV/0/Nbq47D97zhdPncK7QScrHCFVJp74fzhsF83kSDnD8/XL/JB200773-XL.jpg",
+  "page": "https://cccomaha.smugmug.com/2026/EVENTS/July-Worship-Night/i-qzbVNtV",
+  "alt": "Team in blue light",
+  "gallery": "July Worship Night"
+ },
+ {
+  "key": "kids",
+  "title": "Kids card",
+  "where": "Home card, Plan a Visit card",
+  "keep": false,
+  "width": 1200,
+  "smugmug": "https://photos.smugmug.com/2026/EVENTS/Summer-U-2026/i-VRckTj5/0/LzdSc3DdCpm2jDR9DWBC6jmbWn9KtFRNZp54W3LC9/X2/MD601474-X2.jpg",
+  "page": "https://cccomaha.smugmug.com/2026/EVENTS/Summer-U-2026/i-VRckTj5",
+  "alt": "Boys building a craft project",
+  "gallery": "Summer U 2026"
+ },
+ {
+  "key": "ms",
+  "title": "Middle School card",
+  "where": "Home card, Youth page header",
+  "keep": false,
+  "width": 2000,
+  "smugmug": "https://photos.smugmug.com/2025/Youth-Ministry/Fall-Retreat-2025/i-7QbvndS/0/NTZmWTVMC9KfvqnzxFhMWRBHntGJPsRpmdKdVh7Zp/L/SOH01522-L.jpg",
+  "page": "https://cccomaha.smugmug.com/2025/Youth-Ministry/Fall-Retreat-2025/i-7QbvndS",
+  "alt": "Students praying together",
+  "gallery": "Fall Retreat 2025"
+ },
+ {
+  "key": "hs",
+  "title": "High School card",
+  "where": "Home card, Plan a Visit card, Youth page header",
+  "keep": true,
+  "width": 2000
+ },
+ {
+  "key": "college",
+  "title": "College card",
+  "where": "Home card, Plan a Visit card, College page header",
+  "keep": false,
+  "width": 2000,
+  "smugmug": "https://photos.smugmug.com/2025/YA/Summer-Kickoff/i-xN6Lx92/0/Kjg6f6XrQDDRxWDtQ3KxrBtvrGS5hh4FDn4QRMZk3/X2/MD602495-X2.jpg",
+  "page": "https://cccomaha.smugmug.com/2025/YA/Summer-Kickoff/i-xN6Lx92",
+  "alt": "Guy grinning outdoors",
+  "gallery": "YA Summer Kickoff 2025"
+ },
+ {
+  "key": "groups",
+  "title": "Groups card",
+  "where": "Home card, Plan a Visit card, Groups page header",
+  "keep": false,
+  "width": 2000,
+  "smugmug": "https://photos.smugmug.com/2025/YA/Summer-Kickoff/i-kJczXz8/0/Ms5ZPpcZ3d3VzJBTV9CtXQ3rGwT2L7TgrM7jSB9Xc/XL/MD602565-XL.jpg",
+  "page": "https://cccomaha.smugmug.com/2025/YA/Summer-Kickoff/i-kJczXz8",
+  "alt": "Three friends laughing over food",
+  "gallery": "YA Summer Kickoff 2025"
+ },
+ {
+  "key": "visit",
+  "title": "We'd Love to Welcome You",
+  "where": "Plan a Visit page",
+  "keep": false,
+  "width": 1200,
+  "smugmug": "https://photos.smugmug.com/2026/SUNDAYS/November-15/i-Wr6mFMc/0/Ljrg3RdcX4JGsZH3jtVtdc5Sjbp9t3fST8rMHm4qf/L/JB209604-L.jpg",
+  "page": "https://cccomaha.smugmug.com/2026/SUNDAYS/November-15/i-Wr6mFMc",
+  "alt": "Young woman laughing in conversation",
+  "gallery": "Sunday, Nov 15"
+ },
+ {
+  "key": "serveh",
+  "title": "Serve header",
+  "where": "Serve page",
+  "keep": true,
+  "width": 2000
+ },
+ {
+  "key": "servec",
+  "title": "Serve with CCC card",
+  "where": "Next Steps card grid",
+  "keep": false,
+  "width": 1200,
+  "smugmug": "https://photos.smugmug.com/2026/EVENTS/City-Serve-2026/i-Pg6BJVs/0/LGgfHQbZj6cPMRSfKxLjphnztZSsJkMCvmWFMRPJW/XL/AL102155-XL.jpg",
+  "page": "https://cccomaha.smugmug.com/2026/EVENTS/City-Serve-2026/i-Pg6BJVs",
+  "alt": "Rows of packed lunch bags",
+  "gallery": "City Serve 2026"
+ },
+ {
+  "key": "kidsg",
+  "title": "Gallery, large photo",
+  "where": "Kids page photo gallery",
+  "keep": true,
+  "width": 1600
+ },
+ {
+  "key": "evsq",
+  "title": "Classes & Events, square photo",
+  "where": "Classes & Events page intro",
+  "keep": false,
+  "width": 1200,
+  "smugmug": "https://photos.smugmug.com/2026/EVENTS/Missions-Weekend-Events-April-2026/i-LGkzgth/0/MHhK7cWH8kWc62Dqd6Fcqnm8M9sh3QNjLbsFHVLf2/XL/LC402799-XL.jpg",
+  "page": "https://cccomaha.smugmug.com/2026/EVENTS/Missions-Weekend-Events-April-2026/i-LGkzgth",
+  "alt": "Women laughing around a table",
+  "gallery": "Missions Weekend, Apr 2026"
+ },
+ {
+  "key": "evland",
+  "title": "Classes & Events, landscape photo",
+  "where": "Classes & Events page intro",
+  "keep": false,
+  "width": 1200,
+  "smugmug": "https://photos.smugmug.com/2026/EVENTS/City-Serve-2026/i-ccmTLNH/0/MJSBK3mWQ4qjWsq8MzQvGgNswDptVpdHdz3z6MXsQ/XL/MD102085-XL.jpg",
+  "page": "https://cccomaha.smugmug.com/2026/EVENTS/City-Serve-2026/i-ccmTLNH",
+  "alt": "Group around a table",
+  "gallery": "City Serve 2026"
+ },
+ {
+  "key": "nshead",
+  "title": "Next Steps header",
+  "where": "Top of the Next Steps page",
+  "keep": false,
+  "width": 2000,
+  "smugmug": "https://photos.smugmug.com/2026/SUNDAYS/December-13/i-gtM22HR/0/MCphXCLLZKPV7C9BBBH7Lk58TVmS52tbfWg9pJ4Qm/L/JB204196-L.jpg",
+  "page": "https://cccomaha.smugmug.com/2026/SUNDAYS/December-13/i-gtM22HR",
+  "alt": "Two people laughing over coffee",
+  "gallery": "Sunday, Dec 13"
+ },
+ {
+  "key": "ns101",
+  "title": "CCC 101 card",
+  "where": "Next Steps card grid",
+  "keep": true,
+  "width": 1200
+ },
+ {
+  "key": "nsclasses",
+  "title": "Classes & Events card",
+  "where": "Next Steps card grid",
+  "keep": true,
+  "width": 1200
+ },
+ {
+  "key": "nslife",
+  "title": "We Do Life Together card",
+  "where": "Next Steps card grid (same photo as home Panel 04 today)",
+  "keep": false,
+  "width": 1200,
+  "smugmug": "https://photos.smugmug.com/2025/YA/Summer-Kickoff/i-d6FWwpS/0/M5xVKLpDD4D9xJX54rQTZ4mvMp9wF2PS35TLXjZ5K/XL/MD602588-XL.jpg",
+  "page": "https://cccomaha.smugmug.com/2025/YA/Summer-Kickoff/i-d6FWwpS",
+  "alt": "Lawn games outside",
+  "gallery": "YA Summer Kickoff 2025"
+ },
+ {
+  "key": "nsmissions",
+  "title": "Global & Local Missions card",
+  "where": "Next Steps card grid, also the Missions page header",
+  "keep": true,
+  "width": 1200
+ },
+ {
+  "key": "kidshead",
+  "title": "Kids header",
+  "where": "Top of the Kids page",
+  "keep": false,
+  "width": 2000,
+  "smugmug": "https://photos.smugmug.com/2026/EVENTS/Summer-Celebration-2026/Summer-Celebration-2026-Event-Photos/i-3C4ScqW/0/KNb54g7Mxx9qT74VVcfczdbPZcnFJ2QXwvgG5QxCs/XL/JB203243-XL.jpg",
+  "page": "https://cccomaha.smugmug.com/2026/EVENTS/Summer-Celebration-2026/Summer-Celebration-2026-Event-Photos/i-3C4ScqW",
+  "alt": "Boy grinning, bright blue background",
+  "gallery": "Summer Celebration 2026"
+ },
+ {
+  "key": "kidsg2",
+  "title": "Gallery, photo 2",
+  "where": "Kids page photo gallery",
+  "keep": true,
+  "width": 1000
+ },
+ {
+  "key": "kidsg3",
+  "title": "Gallery, photo 3",
+  "where": "Kids page photo gallery",
+  "keep": false,
+  "width": 1000,
+  "smugmug": "https://photos.smugmug.com/2026/EVENTS/Summer-U-2026/i-tMTggpQ/0/KDH2fHp475rgJvs3ThVzrCBvBDkz6qZ39mkzLXsjR/X2/MD601875-X2.jpg",
+  "page": "https://cccomaha.smugmug.com/2026/EVENTS/Summer-U-2026/i-tMTggpQ",
+  "alt": "Girls walking together, black and white",
+  "gallery": "Summer U 2026"
+ },
+ {
+  "key": "kidsg4",
+  "title": "Gallery, photo 4",
+  "where": "Kids page photo gallery",
+  "keep": true,
+  "width": 1000
+ },
+ {
+  "key": "kidsg5",
+  "title": "Gallery, photo 5",
+  "where": "Kids page photo gallery",
+  "keep": true,
+  "width": 1000
+ },
+ {
+  "key": "dedsq",
+  "title": "Parent & Child Dedication, square photo",
+  "where": "Kids page, dedication section",
+  "keep": true,
+  "width": 1200
+ },
+ {
+  "key": "dedland",
+  "title": "Parent & Child Dedication, landscape photo",
+  "where": "Kids page, dedication section",
+  "keep": false,
+  "width": 1200,
+  "smugmug": "https://photos.smugmug.com/2026/Youth-Ministries/Parent-Dedications/October-25/i-wXzxQQ4/0/NgK7kX8XfTbF8t78CqdQjJcNkcd3LwLKgJG5HXvKv/L/AD100613-L.jpg",
+  "page": "https://cccomaha.smugmug.com/2026/Youth-Ministries/Parent-Dedications/October-25/i-wXzxQQ4",
+  "alt": "Family with a toddler",
+  "gallery": "Parent Dedications, Oct 25"
+ },
+ {
+  "key": "mssun",
+  "title": "Middle School: Sunday Mornings",
+  "where": "Youth page, middle school section",
+  "keep": true,
+  "width": 1200
+ },
+ {
+  "key": "mswtc",
+  "title": "Middle School: Worship, Teaching, Community",
+  "where": "Youth page, middle school section",
+  "keep": true,
+  "width": 1200
+ },
+ {
+  "key": "msg1",
+  "title": "Middle School gallery, large photo",
+  "where": "Youth page, middle school gallery",
+  "keep": true,
+  "width": 1600
+ },
+ {
+  "key": "msg2",
+  "title": "Middle School gallery, photo 2",
+  "where": "Youth page, middle school gallery",
+  "keep": true,
+  "width": 1000
+ },
+ {
+  "key": "msg3",
+  "title": "Middle School gallery, photo 3",
+  "where": "Youth page, middle school gallery",
+  "keep": true,
+  "width": 1000
+ },
+ {
+  "key": "msg4",
+  "title": "Middle School gallery, photo 4",
+  "where": "Youth page, middle school gallery",
+  "keep": false,
+  "width": 1000,
+  "smugmug": "https://photos.smugmug.com/2025/Youth-Ministry/Fall-Retreat-2025/i-vxjxw85/0/K5X8mDRx2BFrKqB4g4GtSksTPpTq7MqcJShT2fQpS/XL/SOH01541-XL.jpg",
+  "page": "https://cccomaha.smugmug.com/2025/Youth-Ministry/Fall-Retreat-2025/i-vxjxw85",
+  "alt": "Student worship leader singing",
+  "gallery": "Fall Retreat 2025"
+ },
+ {
+  "key": "msg5",
+  "title": "Middle School gallery, photo 5",
+  "where": "Youth page, middle school gallery",
+  "keep": true,
+  "width": 1000
+ },
+ {
+  "key": "hssun",
+  "title": "High School: Sunday Nights",
+  "where": "Youth page, high school section",
+  "keep": false,
+  "width": 1200,
+  "smugmug": "https://photos.smugmug.com/2026/Youth-Ministries/High-School-Ministry-End-Of-Year-Party/i-ssLCd9z/0/LwdLwP6v4z4Jh98bSWdXgDHmKtWmjWbWWK9xGRXrG/XL/MD501184-XL.jpg",
+  "page": "https://cccomaha.smugmug.com/2026/Youth-Ministries/High-School-Ministry-End-Of-Year-Party/i-ssLCd9z",
+  "alt": "Students on stage and floor",
+  "gallery": "HS End-of-Year Party"
+ },
+ {
+  "key": "hscg",
+  "title": "High School: Community Groups",
+  "where": "Youth page, high school section",
+  "keep": true,
+  "width": 1200
+ },
+ {
+  "key": "hsg1",
+  "title": "High School gallery, large photo",
+  "where": "Youth page, high school gallery",
+  "keep": true,
+  "width": 1600
+ },
+ {
+  "key": "hsg2",
+  "title": "High School gallery, photo 2",
+  "where": "Youth page, high school gallery",
+  "keep": false,
+  "width": 1000,
+  "smugmug": "https://photos.smugmug.com/2026/Youth-Ministries/DR-2026/i-GGDJR6m/0/LC48LqCwwPNgvdDFthzpBqZvPbQJTj2dNq95WxZr2/XL/SOH01764-XL.jpg",
+  "page": "https://cccomaha.smugmug.com/2026/Youth-Ministries/DR-2026/i-GGDJR6m",
+  "alt": "Student grinning in line",
+  "gallery": "DR Mission Trip 2026"
+ },
+ {
+  "key": "hsg3",
+  "title": "High School gallery, photo 3",
+  "where": "Youth page, high school gallery",
+  "keep": true,
+  "width": 1000
+ },
+ {
+  "key": "hsg4",
+  "title": "High School gallery, photo 4",
+  "where": "Youth page, high school gallery",
+  "keep": false,
+  "width": 1000,
+  "smugmug": "https://photos.smugmug.com/2025/Youth-Ministry/LIFE-Conference-2025/i-hZkkFrq/0/KtMLT5qJpBp3LZsd3Qh777RTLQhgRnQpCtDDgg2Mg/L/SOH00525-L.jpg",
+  "page": "https://cccomaha.smugmug.com/2025/Youth-Ministry/LIFE-Conference-2025/i-hZkkFrq",
+  "alt": "Four guys on the grass",
+  "gallery": "LIFE Conference 2025"
+ },
+ {
+  "key": "hsg5",
+  "title": "High School gallery, photo 5",
+  "where": "Youth page, high school gallery (the current photo also appears in the Sunday Nights section)",
+  "keep": true,
+  "width": 1000
+ },
+ {
+  "key": "care",
+  "title": "Join a Renewal Group",
+  "where": "Renewal & Care page",
+  "keep": false,
+  "width": 1200,
+  "smugmug": "https://photos.smugmug.com/2026/EVENTS/July-Worship-Night/i-bjNnkm6/0/KgHL9FJQc6vkrTF33ZMJMPRPj52dPRh2rcWc555mR/XL/JB200980-XL.jpg",
+  "page": "https://cccomaha.smugmug.com/2026/EVENTS/July-Worship-Night/i-bjNnkm6",
+  "alt": "Circle praying, from above",
+  "gallery": "July Worship Night"
+ }
+]
