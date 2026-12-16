@@ -10,9 +10,9 @@
  },
  "p02": {
   "file": "out/p02.avif",
-  "width": 2000,
-  "height": 3000,
-  "bytes": 333690,
+  "width": 1400,
+  "height": 1750,
+  "bytes": 110689,
   "source_size": "O",
   "faces": 2,
   "focus": "36% 34%"
@@ -28,9 +28,9 @@
  },
  "p04": {
   "file": "out/p04.avif",
-  "width": 2000,
-  "height": 3000,
-  "bytes": 447818,
+  "width": 1400,
+  "height": 1750,
+  "bytes": 180981,
   "source_size": "O",
   "faces": 5,
   "focus": "45% 31%"
@@ -55,9 +55,9 @@
  },
  "p07": {
   "file": "out/p07.avif",
-  "width": 2000,
-  "height": 3000,
-  "bytes": 693502,
+  "width": 1400,
+  "height": 1750,
+  "bytes": 225555,
   "source_size": "O",
   "faces": 3,
   "focus": "50% 34%"
@@ -109,9 +109,9 @@
  },
  "visit": {
   "file": "out/visit.avif",
-  "width": 1200,
-  "height": 1800,
-  "bytes": 84019,
+  "width": 840,
+  "height": 1050,
+  "bytes": 42673,
   "source_size": "O",
   "faces": 1,
   "focus": "54% 39%"
@@ -145,9 +145,9 @@
  },
  "nshead": {
   "file": "out/nshead.avif",
-  "width": 2000,
-  "height": 3000,
-  "bytes": 608973,
+  "width": 1400,
+  "height": 1750,
+  "bytes": 196405,
   "source_size": "O",
   "faces": 1,
   "focus": "41% 30%"
@@ -181,9 +181,9 @@
  },
  "dedland": {
   "file": "out/dedland.avif",
-  "width": 1200,
-  "height": 1800,
-  "bytes": 139308,
+  "width": 840,
+  "height": 1050,
+  "bytes": 77490,
   "source_size": "O",
   "faces": 6,
   "focus": "44% 25%"
@@ -226,9 +226,9 @@
  },
  "care": {
   "file": "out/care.avif",
-  "width": 1200,
-  "height": 1800,
-  "bytes": 316425,
+  "width": 840,
+  "height": 1050,
+  "bytes": 100980,
   "source_size": "O",
   "faces": 0,
   "focus": "50% 40%"
