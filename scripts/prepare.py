@@ -69,7 +69,7 @@ def main():
         fs = faces(img)
         w, h = img.size
         fx, fy = focus(fs, w, h)
-        tw = min(s["width"], w) if w >= h else min(round(s["width"] * 0.75), w)
+        tw = min(s["width"], w)
         out = img.resize((tw, round(h * tw / w)), Image.LANCZOS)
         buf = io.BytesIO()
         out.save(buf, "AVIF", quality=62, speed=4)  # no exif passed = metadata stripped
