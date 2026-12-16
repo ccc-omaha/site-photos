@@ -69,6 +69,8 @@ def main():
         fs = faces(img)
         w, h = img.size
         fx, fy = focus(fs, w, h)
+        if s.get("focus"):  # a person set the main subject by hand
+            fx, fy = (float(v.rstrip("%")) / 100 for v in s["focus"].split())
         src = img
         if h > w:  # portrait: trim to 4:5 around the faces, cap width to save bandwidth
             x, y, cw, ch = crop_box(w, h, 4 / 5, fx, fy)
