@@ -69,7 +69,16 @@ def main():
         fs = faces(img)
         w, h = img.size
         fx, fy = focus(fs, w, h)
-        tw = min(s["width"], w)
+        src = img
+        if h > w:  # portrait: trim to 4:5 around the faces, cap width to save bandwidth
+            x, y, cw, ch = crop_box(w, h, 4 / 5, fx, fy)
+            src = img.crop((round(x), round(y), round(x + cw), round(y + ch)))
+            fx, fy = (fx * w - x) / cw, (fy * h - y) / ch
+            fs = [(f[0] - x, f[1] - y, f[2], f[3], f[4]) for f in fs]
+            img, w, h = src, src.width, src.height
+            tw = min(round(s["width"] * 0.7), w)
+        else:
+            tw = min(s["width"], w)
         out = img.resize((tw, round(h * tw / w)), Image.LANCZOS)
         buf = io.BytesIO()
         out.save(buf, "AVIF", quality=62, speed=4)  # no exif passed = metadata stripped
