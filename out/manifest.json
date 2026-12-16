@@ -24,7 +24,7 @@
   "bytes": 175787,
   "source_size": "O",
   "faces": 9,
-  "focus": "37% 38%"
+  "focus": "68% 35%"
  },
  "p04": {
   "file": "out/p04.avif",
@@ -42,7 +42,7 @@
   "bytes": 300474,
   "source_size": "O",
   "faces": 1,
-  "focus": "81% 81%"
+  "focus": "50% 30%"
  },
  "p06": {
   "file": "out/p06.avif",
@@ -141,7 +141,7 @@
   "bytes": 119935,
   "source_size": "O",
   "faces": 1,
-  "focus": "19% 40%"
+  "focus": "50% 40%"
  },
  "nshead": {
   "file": "out/nshead.avif",
@@ -195,7 +195,7 @@
   "bytes": 60443,
   "source_size": "O",
   "faces": 6,
-  "focus": "25% 42%"
+  "focus": "72% 40%"
  },
  "hssun": {
   "file": "out/hssun.avif",
