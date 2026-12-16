@@ -1,0 +1,236 @@
+{
+ "p01": {
+  "file": "out/p01.avif",
+  "width": 1600,
+  "height": 1067,
+  "bytes": 97638,
+  "source_size": "X3",
+  "faces": 6,
+  "focus": "45% 46%"
+ },
+ "p02": {
+  "file": "out/p02.avif",
+  "width": 800,
+  "height": 1200,
+  "bytes": 51268,
+  "source_size": "X3",
+  "faces": 2,
+  "focus": "35% 35%"
+ },
+ "p03": {
+  "file": "out/p03.avif",
+  "width": 1600,
+  "height": 1067,
+  "bytes": 124204,
+  "source_size": "X3",
+  "faces": 11,
+  "focus": "36% 34%"
+ },
+ "p04": {
+  "file": "out/p04.avif",
+  "width": 800,
+  "height": 1200,
+  "bytes": 87897,
+  "source_size": "X3",
+  "faces": 5,
+  "focus": "45% 31%"
+ },
+ "p05": {
+  "file": "out/p05.avif",
+  "width": 1600,
+  "height": 1067,
+  "bytes": 218984,
+  "source_size": "X3",
+  "faces": 1,
+  "focus": "81% 82%"
+ },
+ "p06": {
+  "file": "out/p06.avif",
+  "width": 1600,
+  "height": 1067,
+  "bytes": 63137,
+  "source_size": "X3",
+  "faces": 1,
+  "focus": "51% 22%"
+ },
+ "p07": {
+  "file": "out/p07.avif",
+  "width": 800,
+  "height": 1200,
+  "bytes": 85786,
+  "source_size": "X3",
+  "faces": 4,
+  "focus": "51% 34%"
+ },
+ "p08": {
+  "file": "out/p08.avif",
+  "width": 1600,
+  "height": 1067,
+  "bytes": 105467,
+  "source_size": "X3",
+  "faces": 0,
+  "focus": "50% 40%"
+ },
+ "kids": {
+  "file": "out/kids.avif",
+  "width": 1200,
+  "height": 800,
+  "bytes": 67058,
+  "source_size": "X3",
+  "faces": 2,
+  "focus": "47% 28%"
+ },
+ "ms": {
+  "file": "out/ms.avif",
+  "width": 1600,
+  "height": 1067,
+  "bytes": 91890,
+  "source_size": "X3",
+  "faces": 0,
+  "focus": "50% 40%"
+ },
+ "college": {
+  "file": "out/college.avif",
+  "width": 1600,
+  "height": 1067,
+  "bytes": 98988,
+  "source_size": "X3",
+  "faces": 1,
+  "focus": "45% 36%"
+ },
+ "groups": {
+  "file": "out/groups.avif",
+  "width": 1600,
+  "height": 1067,
+  "bytes": 120106,
+  "source_size": "X3",
+  "faces": 3,
+  "focus": "49% 39%"
+ },
+ "visit": {
+  "file": "out/visit.avif",
+  "width": 800,
+  "height": 1200,
+  "bytes": 46819,
+  "source_size": "X3",
+  "faces": 1,
+  "focus": "54% 39%"
+ },
+ "servec": {
+  "file": "out/servec.avif",
+  "width": 1200,
+  "height": 800,
+  "bytes": 63977,
+  "source_size": "X3",
+  "faces": 1,
+  "focus": "34% 13%"
+ },
+ "evsq": {
+  "file": "out/evsq.avif",
+  "width": 1200,
+  "height": 800,
+  "bytes": 85381,
+  "source_size": "X3",
+  "faces": 6,
+  "focus": "42% 31%"
+ },
+ "evland": {
+  "file": "out/evland.avif",
+  "width": 1200,
+  "height": 800,
+  "bytes": 129806,
+  "source_size": "X3",
+  "faces": 5,
+  "focus": "38% 31%"
+ },
+ "nshead": {
+  "file": "out/nshead.avif",
+  "width": 800,
+  "height": 1200,
+  "bytes": 91757,
+  "source_size": "X3",
+  "faces": 1,
+  "focus": "41% 30%"
+ },
+ "nslife": {
+  "file": "out/nslife.avif",
+  "width": 1200,
+  "height": 800,
+  "bytes": 108418,
+  "source_size": "X3",
+  "faces": 3,
+  "focus": "54% 33%"
+ },
+ "kidshead": {
+  "file": "out/kidshead.avif",
+  "width": 1600,
+  "height": 1067,
+  "bytes": 58805,
+  "source_size": "X3",
+  "faces": 1,
+  "focus": "42% 43%"
+ },
+ "kidsg3": {
+  "file": "out/kidsg3.avif",
+  "width": 1000,
+  "height": 667,
+  "bytes": 70085,
+  "source_size": "X3",
+  "faces": 0,
+  "focus": "50% 40%"
+ },
+ "dedland": {
+  "file": "out/dedland.avif",
+  "width": 800,
+  "height": 1200,
+  "bytes": 79988,
+  "source_size": "X3",
+  "faces": 6,
+  "focus": "44% 25%"
+ },
+ "msg4": {
+  "file": "out/msg4.avif",
+  "width": 1000,
+  "height": 667,
+  "bytes": 62276,
+  "source_size": "X3",
+  "faces": 10,
+  "focus": "29% 38%"
+ },
+ "hssun": {
+  "file": "out/hssun.avif",
+  "width": 1200,
+  "height": 800,
+  "bytes": 93824,
+  "source_size": "X3",
+  "faces": 5,
+  "focus": "59% 74%"
+ },
+ "hsg2": {
+  "file": "out/hsg2.avif",
+  "width": 1000,
+  "height": 667,
+  "bytes": 59321,
+  "source_size": "X3",
+  "faces": 6,
+  "focus": "54% 28%"
+ },
+ "hsg4": {
+  "file": "out/hsg4.avif",
+  "width": 1000,
+  "height": 800,
+  "bytes": 140252,
+  "source_size": "X3",
+  "faces": 4,
+  "focus": "43% 39%"
+ },
+ "care": {
+  "file": "out/care.avif",
+  "width": 800,
+  "height": 1200,
+  "bytes": 139774,
+  "source_size": "X3",
+  "faces": 0,
+  "focus": "50% 40%"
+ }
+}
