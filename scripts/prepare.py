@@ -36,7 +36,7 @@ def faces(img):
     out = []
     for r in (f if f is not None else []):
         x, y, fw, fh = (r[:4] / scale).tolist()
-        if fw >= w * 0.025:  # ignore tiny background faces
+        if fw >= w * 0.04:  # ignore small background faces so they do not pull the crop
             out.append((x, y, fw, fh, float(r[-1])))
     return out
 
