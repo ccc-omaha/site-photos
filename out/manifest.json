@@ -5,8 +5,8 @@
   "height": 1334,
   "bytes": 132768,
   "source_size": "O",
-  "faces": 1,
-  "focus": "83% 26%"
+  "faces": 0,
+  "focus": "50% 40%"
  },
  "p02": {
   "file": "out/p02.avif",
@@ -122,8 +122,8 @@
   "height": 800,
   "bytes": 62029,
   "source_size": "O",
-  "faces": 1,
-  "focus": "34% 13%"
+  "faces": 0,
+  "focus": "50% 40%"
  },
  "evsq": {
   "file": "out/evsq.avif",
@@ -140,8 +140,8 @@
   "height": 800,
   "bytes": 119935,
   "source_size": "O",
-  "faces": 5,
-  "focus": "38% 31%"
+  "faces": 1,
+  "focus": "19% 40%"
  },
  "nshead": {
   "file": "out/nshead.avif",
@@ -158,8 +158,8 @@
   "height": 800,
   "bytes": 104997,
   "source_size": "O",
-  "faces": 3,
-  "focus": "54% 33%"
+  "faces": 0,
+  "focus": "50% 40%"
  },
  "kidshead": {
   "file": "out/kidshead.avif",
@@ -203,8 +203,8 @@
   "height": 800,
   "bytes": 91414,
   "source_size": "O",
-  "faces": 4,
-  "focus": "61% 70%"
+  "faces": 0,
+  "focus": "50% 40%"
  },
  "hsg2": {
   "file": "out/hsg2.avif",
