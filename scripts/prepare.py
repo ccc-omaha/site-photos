@@ -9,14 +9,16 @@ import numpy as np, cv2
 from PIL import Image, ImageOps, ImageDraw
 import pillow_avif  # noqa: registers AVIF
 
-SIZES = ["X3", "X2", "XL", "L"]
+SIZES = ["O", "X5", "X4", "X3", "X2", "XL", "L"]
 MODEL = "face_detection_yunet_2023mar.onnx"
 UA = {"User-Agent": "ccc-site-photos/1.0"}
 
 def fetch(url):
     cur = next(s for s in SIZES if f"/{s}/" in url)
     for s in SIZES:
-        u = url.replace(f"/{cur}/", f"/{s}/").replace(f"-{cur}.jpg", f"-{s}.jpg")
+        u = url.replace(f"/{cur}/", f"/{s}/").replace(f"-{cur}.jpg", "" if s == "O" else f"-{s}.jpg")
+        if s == "O":
+            u = u.rsplit("/", 1)[0] + "/" + url.rsplit("/", 1)[1].replace(f"-{cur}.jpg", ".jpg")
         try:
             with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60) as r:
                 return r.read(), s
@@ -67,7 +69,7 @@ def main():
         fs = faces(img)
         w, h = img.size
         fx, fy = focus(fs, w, h)
-        tw = min(s["width"], w)
+        tw = min(s["width"], w) if w >= h else min(round(s["width"] * 0.75), w)
         out = img.resize((tw, round(h * tw / w)), Image.LANCZOS)
         buf = io.BytesIO()
         out.save(buf, "AVIF", quality=62, speed=4)  # no exif passed = metadata stripped
