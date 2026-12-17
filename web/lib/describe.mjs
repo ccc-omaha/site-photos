@@ -15,11 +15,12 @@ export const lastErrors = [];
 export const state = { usedAI: false };
 export async function describe(buffer, { gallery, spotTitle } = {}) {
   lastErrors.length = 0; state.usedAI = false;
-  const key = process.env.ANTHROPIC_API_KEY;
+  const key = process.env.ANTHROPIC_API_KEY || process.env.NETLIFY_AI_GATEWAY_KEY;
+  if (!key) lastErrors.push("no AI key in env: " + Object.keys(process.env).filter((k) => /AI|ANTHROPIC/.test(k)).join(","));
   if (key) {
     try {
       const jpg = await sharp(buffer, { failOn: "none" }).rotate().resize({ width: 800, withoutEnlargement: true }).jpeg({ quality: 75 }).toBuffer();
-      const base = (process.env.ANTHROPIC_BASE_URL || "https://api.anthropic.com").replace(/\/$/, "");
+      const base = (process.env.ANTHROPIC_BASE_URL || process.env.NETLIFY_AI_GATEWAY_URL || "https://api.anthropic.com").replace(/\/$/, "");
       for (const model of MODELS) {
         const r = await fetch(`${base}/v1/messages`, {
           method: "POST",
@@ -41,4 +42,4 @@ export async function describe(buffer, { gallery, spotTitle } = {}) {
   }
   return fallbackAlt(gallery, spotTitle);
 }
-export const aiAvailable = () => Boolean(process.env.ANTHROPIC_API_KEY);
+export const aiAvailable = () => Boolean(process.env.ANTHROPIC_API_KEY || process.env.NETLIFY_AI_GATEWAY_KEY);
