@@ -125,13 +125,16 @@
 
 <script>
 const $=s=>document.querySelector(s);
+let PASS=sessionStorage.getItem("sp-pass")||"";
+const api=(u,o={})=>fetch(u,{...o,headers:{...(o.headers||{}),"x-passcode":PASS}});
 let DATA=[], FILTER="All", active=null, src=null, focus={x:.5,y:.4}, lastChange=null;
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const focusOf=url=>{const m=(url||"").match(/__f(\d{1,3})-(\d{1,3})\./);return m?`${m[1]}% ${m[2]}%`:"50% 50%"};
 
 async function load(){
   try{
-    const r=await fetch("/api/spots");const j=await r.json();
+    const r=await api("/api/spots");const j=await r.json();
+    if(j.needPass){PASS=prompt(PASS?"That passcode didn't work. Try again:":"Enter the Site Photos passcode:")||"";sessionStorage.setItem("sp-pass",PASS);return load()}
     if(j.error) throw new Error(j.error);
     DATA=j.spots; render();
   }catch(e){$("#main").innerHTML=`<p class="status err" role="alert">Couldn't load the photo spots: ${esc(e.message)}</p>`}
@@ -204,7 +207,7 @@ $("#picker").addEventListener("click",e=>{if(!src)return;const r=$("#pickImg").g
 $("#picker").addEventListener("keydown",e=>{const d={ArrowLeft:[-.03,0],ArrowRight:[.03,0],ArrowUp:[0,-.03],ArrowDown:[0,.03]}[e.key];if(!d||!src)return;e.preventDefault();focus={x:Math.min(1,Math.max(0,focus.x+d[0])),y:Math.min(1,Math.max(0,focus.y+d[1]))};updateFocus()});
 $("#smug").addEventListener("change",async e=>{
   const v=e.target.value.trim();if(!v)return;$("#file").value="";status("Finding that photo…");
-  try{const r=await fetch("/api/resolve?url="+encodeURIComponent(v));const j=await r.json();if(j.error)throw new Error(j.error);src={url:v};setPreview(j.image);status("")}catch(err){src=null;setPreview(null);status(err.message,"err")}
+  try{const r=await api("/api/resolve?url="+encodeURIComponent(v));const j=await r.json();if(j.error)throw new Error(j.error);src={url:v};setPreview(j.image);status("")}catch(err){src=null;setPreview(null);status(err.message,"err")}
 });
 $("#file").addEventListener("change",async e=>{
   const f=e.target.files[0];if(!f)return;$("#smug").value="";status("Preparing photo…");
@@ -219,7 +222,7 @@ $("#go").addEventListener("click",()=>approve(active,src,focus,$("#alt").value.t
 async function approve(s,source,f,alt){
   const inDlg=$("#dlg").open; if(inDlg){$("#go").disabled=true;status("Processing and publishing… this takes a few seconds.")}
   try{
-    const r=await fetch("/api/approve",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({key:s.key,source,focus:f,alt})});
+    const r=await api("/api/approve",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({key:s.key,source,focus:f,alt})});
     const j=await r.json();if(!r.ok||j.error)throw new Error(j.error||"Something went wrong.");
     lastChange={s,previous:j.previous};
     s.current=j.image;s._viewOpt=false;(s.history??=[]).unshift({at:new Date().toISOString(),previous:j.previous,next:j.image});

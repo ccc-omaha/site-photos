@@ -1,5 +1,7 @@
+import { checkPass } from "../../lib/auth.mjs";
 // GET /api/resolve?url=: turn a SmugMug photo page link into a viewable image link for the preview.
 export default async (req) => {
+  const denied = checkPass(req); if (denied) return denied;
   const link = new URL(req.url).searchParams.get("url") || "";
   try {
     if (!/^https:\/\/([a-z0-9-]+\.)*smugmug\.com\//i.test(link)) throw new Error("Paste a link from cccomaha.smugmug.com.");

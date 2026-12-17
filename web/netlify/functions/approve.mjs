@@ -1,3 +1,4 @@
+import { checkPass } from "../../lib/auth.mjs";
 // POST /api/approve: process a photo and make it live in one spot.
 // Body: { key, source: { url } | { dataUrl } | { revert: {fileId,url,alt} }, focus: {x,y}, alt }
 import sharp from "sharp";
@@ -36,6 +37,7 @@ async function fetchBytes(source) {
 }
 
 export default async (req) => {
+  const denied = checkPass(req); if (denied) return denied;
   if (req.method !== "POST") return new Response("POST only", { status: 405 });
   try {
     const { key, source, focus, alt, by } = await req.json();

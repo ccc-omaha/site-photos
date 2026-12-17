@@ -1,9 +1,11 @@
+import { checkPass } from "../../lib/auth.mjs";
 // GET /api/spots: every spot with the photo that's live right now, plus any seasonal options.
 import { SPOTS, getItem } from "../../lib/webflow.mjs";
 import options from "../../options.json" with { type: "json" };
 import { getStore } from "@netlify/blobs";
 
-export default async () => {
+export default async (req) => {
+  const denied = checkPass(req); if (denied) return denied;
   try {
     const item = await getItem();
     const fd = item.fieldData || {};
