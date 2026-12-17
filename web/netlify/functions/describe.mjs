@@ -9,7 +9,7 @@ export default async (req) => {
     const r = await fetch(url);
     if (!r.ok) throw new Error("Couldn't load the photo.");
     const alt = await describe(Buffer.from(await r.arrayBuffer()), { gallery, spotTitle: title });
-    return Response.json({ alt, notes: lastErrors.length ? [...lastErrors] : undefined, base: (process.env.ANTHROPIC_BASE_URL || "").replace(/^https?:\/\//, "").slice(0, 40) });
+    return Response.json({ alt, notes: lastErrors.length ? [...lastErrors] : undefined, env: Object.keys(process.env).filter((k) => /ANTHROPIC|AI_GATEWAY/.test(k)), gw: (process.env.NETLIFY_AI_GATEWAY_URL || "").replace(/^https?:\/\//, "").slice(0, 60) });
   } catch (e) {
     return Response.json({ error: e.message }, { status: 400 });
   }
