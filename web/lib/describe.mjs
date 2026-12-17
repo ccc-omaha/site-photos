@@ -27,7 +27,7 @@ export async function describe(buffer, { gallery, spotTitle } = {}) {
             model, max_tokens: 120,
             messages: [{ role: "user", content: [
               { type: "image", source: { type: "base64", media_type: "image/jpeg", data: jpg.toString("base64") } },
-              { type: "text", text: `Write alt text for this photo on a church website (Christ Community Church, Omaha).${gallery ? ` It's from the SmugMug gallery "${gallery}".` : ""} One plain sentence, under 15 words, describing what's happening. No "image of" or "photo of". Don't guess names. Reply with the alt text only.` },
+              { type: "text", text: `Write alt text for this photo on a church website.${gallery ? ` It's from a photo gallery called "${gallery}".` : ""} One plain sentence, under 15 words, describing what's happening. No "image of" or "photo of". Don't name people or places, and don't mention the church name. Reply with the alt text only.` },
             ] }],
           }),
         });
