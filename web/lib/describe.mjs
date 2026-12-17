@@ -11,7 +11,9 @@ export function fallbackAlt(gallery, spotTitle) {
   return nice ? `${nice} at Christ Community Church` : `${spotTitle} photo at Christ Community Church`;
 }
 
+export const lastErrors = [];
 export async function describe(buffer, { gallery, spotTitle } = {}) {
+  lastErrors.length = 0;
   const key = process.env.ANTHROPIC_API_KEY;
   if (key) {
     try {
@@ -29,12 +31,12 @@ export async function describe(buffer, { gallery, spotTitle } = {}) {
             ] }],
           }),
         });
-        if (!r.ok) continue;
+        if (!r.ok) { lastErrors.push(`${model}: ${r.status} ${(await r.text()).slice(0, 200)}`); continue; }
         const j = await r.json();
         const t = j.content?.find((c) => c.type === "text")?.text?.trim().replace(/^"|"$/g, "");
         if (t) return t;
       }
-    } catch {}
+    } catch (e) { lastErrors.push(String(e)); }
   }
   return fallbackAlt(gallery, spotTitle);
 }
