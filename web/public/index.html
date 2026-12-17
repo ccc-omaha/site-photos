@@ -207,7 +207,7 @@ function openSwap(s,preset){
   $("#dlgTitle").textContent="Swap photo: "+s.title;$("#dlgWhere").textContent=s.where;
   $("#smug").value="";$("#file").value="";$("#alt").value=preset?.alt||"";$("#dlgStatus").textContent="";$("#dlgStatus").className="status";
   setPreview(null);
-  if(preset){src={url:preset.url,gallery:preset.gallery};if(!preset.alt)status("Click the main person's face, then Make it live.");const f=(preset.focus||"50% 40%").split(" ").map(v=>parseFloat(v)/100);focus={x:f[0],y:f[1]};setPreview(preset.preview)}
+  if(preset){src={url:preset.url,gallery:preset.gallery};if(!preset.alt&&/smugmug\.com/.test(preset.preview||""))setTimeout(()=>autoDescribe(preset.preview,preset.gallery));if(!preset.alt)status("Click the main person's face, then Make it live.");const f=(preset.focus||"50% 40%").split(" ").map(v=>parseFloat(v)/100);focus={x:f[0],y:f[1]};setPreview(preset.preview)}
   fillGalSelect(s);
   $("#dlg").showModal();
 }
@@ -226,7 +226,7 @@ $("#picker").addEventListener("click",e=>{if(!src)return;const r=$("#pickImg").g
 $("#picker").addEventListener("keydown",e=>{const d={ArrowLeft:[-.03,0],ArrowRight:[.03,0],ArrowUp:[0,-.03],ArrowDown:[0,.03]}[e.key];if(!d||!src)return;e.preventDefault();focus={x:Math.min(1,Math.max(0,focus.x+d[0])),y:Math.min(1,Math.max(0,focus.y+d[1]))};updateFocus()});
 $("#smug").addEventListener("change",async e=>{
   const v=e.target.value.trim();if(!v)return;$("#file").value="";status("Finding that photo…");
-  try{const r=await api("/api/resolve?url="+encodeURIComponent(v));const j=await r.json();if(j.error)throw new Error(j.error);src={url:v};setPreview(j.image);status("")}catch(err){src=null;setPreview(null);status(err.message,"err")}
+  try{const r=await api("/api/resolve?url="+encodeURIComponent(v));const j=await r.json();if(j.error)throw new Error(j.error);src={url:v};setPreview(j.image);status("");autoDescribe(j.image)}catch(err){src=null;setPreview(null);status(err.message,"err")}
 });
 $("#file").addEventListener("change",async e=>{
   const f=e.target.files[0];if(!f)return;$("#smug").value="";status("Preparing photo…");
@@ -307,8 +307,16 @@ async function showGal(url){
   g.innerHTML=ph.length?ph.map((p,n)=>`<button type="button" role="listitem" aria-pressed="false" data-n="${n}" aria-label="Photo ${n+1} from ${esc(gal?.title)}"><img src="${esc(p.thumb)}" alt="" loading="lazy"></button>`).join(""):`<p class="hint">No photos found in this gallery.</p>`;
   g.onclick=e=>{const b=e.target.closest("button[data-n]");if(!b)return;
     g.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");
-    const p=ph[+b.dataset.n];$("#smug").value="";$("#file").value="";src={url:p.page,gallery:gal?.title};focus={x:.5,y:.4};setPreview(p.large);
+    const p=ph[+b.dataset.n];$("#smug").value="";$("#file").value="";src={url:p.page,gallery:gal?.title};focus={x:.5,y:.4};setPreview(p.large);autoDescribe(p.large,gal?.title);
     status("Now click the main person's face, then Make it live.")};
+}
+
+let descReq=0;
+async function autoDescribe(url,gallery){
+  const my=++descReq;const a=$("#alt");a.value="";a.placeholder="Writing a description…";
+  try{const r=await api("/api/describe",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({url,gallery,title:active?.title})});const j=await r.json();
+    if(my===descReq&&j.alt&&!a.value)a.value=j.alt}catch{}
+  if(my===descReq)a.placeholder="Leave blank and it gets written for you";
 }
 $("#galSel").addEventListener("change",e=>showGal(e.target.value));
 load().then(loadSmug);
