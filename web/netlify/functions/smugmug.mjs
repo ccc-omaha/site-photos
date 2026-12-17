@@ -34,8 +34,9 @@ async function photos(link) {
     if (!sizes.length) return null;
     sizes.sort((a, b) => a.w - b.w);
     const thumb = sizes.find((s) => s.w >= 400) || sizes.at(-1);
-    const large = sizes.at(-1);
-    return { page: unent(tag(it, "link")), thumb: thumb.url, large: large.url, w: large.w, h: large.h };
+    const large = sizes.find((s) => Math.max(s.w, s.h) >= 1200) || sizes.at(-1); // preview size; swaps fetch the original
+    const big = sizes.at(-1);
+    return { page: unent(tag(it, "link")), thumb: thumb.url, large: large.url, w: big.w, h: big.h };
   }).filter(Boolean);
 }
 
