@@ -2,7 +2,7 @@ import sharp from "sharp";
 // Writes the screen-reader description automatically.
 // Uses Claude through Netlify AI Gateway when available (Netlify sets ANTHROPIC_API_KEY / ANTHROPIC_BASE_URL);
 // otherwise falls back to a description built from the SmugMug gallery name.
-const MODELS = ["claude-haiku-4-5", "claude-sonnet-4-5"];
+const MODELS = ["claude-haiku-5-5", "claude-haiku-4-5"];
 
 export function fallbackAlt(gallery, spotTitle) {
   const g = (gallery || "").replace(/\b\d{1,2} \d{1,2} \d{2}\b/g, "").replace(/\s+/g, " ").trim();
@@ -12,8 +12,9 @@ export function fallbackAlt(gallery, spotTitle) {
 }
 
 export const lastErrors = [];
+export const state = { usedAI: false };
 export async function describe(buffer, { gallery, spotTitle } = {}) {
-  lastErrors.length = 0;
+  lastErrors.length = 0; state.usedAI = false;
   const key = process.env.ANTHROPIC_API_KEY;
   if (key) {
     try {
@@ -34,7 +35,7 @@ export async function describe(buffer, { gallery, spotTitle } = {}) {
         if (!r.ok) { lastErrors.push(`${model}: ${r.status} ${(await r.text()).slice(0, 200)}`); continue; }
         const j = await r.json();
         const t = j.content?.find((c) => c.type === "text")?.text?.trim().replace(/^"|"$/g, "");
-        if (t) return t;
+        if (t) { state.usedAI = true; return t; }
       }
     } catch (e) { lastErrors.push(String(e)); }
   }

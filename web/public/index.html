@@ -208,7 +208,7 @@ function openSwap(s,preset){
   $("#smug").value="";$("#file").value="";$("#alt").value=preset?.alt||"";$("#dlgStatus").textContent="";$("#dlgStatus").className="status";
   setPreview(null);
   if(preset){src={url:preset.url,gallery:preset.gallery};if(!preset.alt&&/smugmug\.com/.test(preset.preview||""))setTimeout(()=>autoDescribe(preset.preview,preset.gallery));if(!preset.alt)status("Click the main person's face, then Make it live.");const f=(preset.focus||"50% 40%").split(" ").map(v=>parseFloat(v)/100);focus={x:f[0],y:f[1]};setPreview(preset.preview)}
-  fillGalSelect(s);
+  fillGalSelect(s,preset?.gallery);
   $("#dlg").showModal();
 }
 function setPreview(url){
@@ -293,10 +293,11 @@ async function loadSmug(){
   });
   let i=0;await Promise.all(Array.from({length:4},async()=>{while(i<jobs.length)await jobs[i++]()}));
 }
-function fillGalSelect(s){
+function fillGalSelect(s,want){
   const best=galsFor(s);const rest=GALS.filter(g=>!best.includes(g));
   const opt=g=>`<option value="${esc(g.url)}">${esc(g.title)} · ${esc(g.path.split("/").slice(0,-1).join(" / "))} · ${fmtDate(g.date)}</option>`;
   $("#galSel").innerHTML=(best.length?`<optgroup label="Best matches">${best.map(opt).join("")}</optgroup>`:"")+`<optgroup label="All recent galleries">${rest.map(opt).join("")}</optgroup>`;
+  const w=want&&GALS.find(g=>g.title===want);if(w)$("#galSel").value=w.url;
   showGal($("#galSel").value);
 }
 async function showGal(url){
@@ -314,7 +315,8 @@ async function showGal(url){
 let descReq=0;
 async function autoDescribe(url,gallery){
   const my=++descReq;const a=$("#alt");a.value="";a.placeholder="Writing a description…";
-  try{const r=await api("/api/describe",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({url,gallery,title:active?.title})});const j=await r.json();
+  try{const r=await api("/api/describe",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({url,gallery,title:active?.title})});let j=await r.json();
+    if(j.ai===false&&my===descReq){await new Promise(z=>setTimeout(z,1500));j=await (await api("/api/describe",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({url,gallery,title:active?.title})})).json()}
     if(my===descReq&&j.alt&&!a.value)a.value=j.alt}catch{}
   if(my===descReq)a.placeholder="Leave blank and it gets written for you";
 }
