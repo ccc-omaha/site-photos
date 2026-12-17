@@ -16,7 +16,13 @@
      "page": "680b8ea11846a7cf255d9d6b",
      "element": "a1e282de-5de2-0b08-fc8e-bbb3a11c727a"
     }
-   ]
+   ],
+   "field_id": "aadbdc5e2fcc6cb1b5924acf2e4b4f94",
+   "field_slug": "home-this-week-s-message",
+   "current": {
+    "asset_id": "67bfa31a924f759f9f36a27c",
+    "url": "https://s3.amazonaws.com/webflow-prod-assets/67bf775afc4b8240e7e400a1/67bfa31a924f759f9f36a27c_download.webp"
+   }
   },
   {
    "key": "p01",
@@ -42,7 +48,13 @@
     }
    ],
    "webflow_asset": "6b230e79ef1cc588231bd4c8",
-   "approved": "2026-12-16"
+   "approved": "2026-12-16",
+   "field_id": "d2c5c912d3b7a2d969416185434beb73",
+   "field_slug": "home-panel-01",
+   "current": {
+    "asset_id": "6b230e79ef1cc588231bd4c8",
+    "url": "https://cdn.prod.website-files.com/67bf775afc4b8240e7e400a1/6b230e79ef1cc588231bd4c8_site-photo-p01__f50-40.avif"
+   }
   },
   {
    "key": "p02",
@@ -68,7 +80,13 @@
     }
    ],
    "webflow_asset": "6b230e7a0422230d5ba450fd",
-   "approved": "2026-12-16"
+   "approved": "2026-12-16",
+   "field_id": "97aff78ddb5a132692e01eabd69345e7",
+   "field_slug": "home-panel-02",
+   "current": {
+    "asset_id": "6b230e7a0422230d5ba450fd",
+    "url": "https://cdn.prod.website-files.com/67bf775afc4b8240e7e400a1/6b230e7a0422230d5ba450fd_site-photo-p02__f36-34.avif"
+   }
   },
   {
    "key": "p03",
@@ -95,7 +113,13 @@
     }
    ],
    "webflow_asset": "6b230e7c21e9a41d30e5f9f4",
-   "approved": "2026-12-16"
+   "approved": "2026-12-16",
+   "field_id": "47c1b54a94fed03b9670379f3b9f9557",
+   "field_slug": "home-panel-03",
+   "current": {
+    "asset_id": "6b230e7c21e9a41d30e5f9f4",
+    "url": "https://cdn.prod.website-files.com/67bf775afc4b8240e7e400a1/6b230e7c21e9a41d30e5f9f4_site-photo-p03__f68-35.avif"
+   }
   },
   {
    "key": "p04",
@@ -121,7 +145,13 @@
     }
    ],
    "webflow_asset": "6b230e7d29ff925584920bbb",
-   "approved": "2026-12-16"
+   "approved": "2026-12-16",
+   "field_id": "5f8cc44f73d122c6bae7780673e9efac",
+   "field_slug": "home-panel-04",
+   "current": {
+    "asset_id": "6b230e7d29ff925584920bbb",
+    "url": "https://cdn.prod.website-files.com/67bf775afc4b8240e7e400a1/6b230e7d29ff925584920bbb_site-photo-p04__f45-31.avif"
+   }
   },
   {
    "key": "p05",
@@ -148,7 +178,13 @@
     }
    ],
    "webflow_asset": "6b230e7e32aceb3265466037",
-   "approved": "2026-12-16"
+   "approved": "2026-12-16",
+   "field_id": "f97eef6fb467f23c84eac7465347fa3b",
+   "field_slug": "home-panel-05",
+   "current": {
+    "asset_id": "6b230e7e32aceb3265466037",
+    "url": "https://cdn.prod.website-files.com/67bf775afc4b8240e7e400a1/6b230e7e32aceb3265466037_site-photo-p05__f50-30.avif"
+   }
   },
   {
    "key": "p06",
@@ -174,7 +210,13 @@
     }
    ],
    "webflow_asset": "6b230e7ffe5f74041b60bec3",
-   "approved": "2026-12-16"
+   "approved": "2026-12-16",
+   "field_id": "efa3c018db8206ceafefc0820595a502",
+   "field_slug": "home-panel-06",
+   "current": {
+    "asset_id": "6b230e7ffe5f74041b60bec3",
+    "url": "https://cdn.prod.website-files.com/67bf775afc4b8240e7e400a1/6b230e7ffe5f74041b60bec3_site-photo-p06__f51-22.avif"
+   }
   },
   {
    "key": "p07",
@@ -200,7 +242,13 @@
     }
    ],
    "webflow_asset": "6b230e83d1abf1ddb21059d4",
-   "approved": "2026-12-16"
+   "approved": "2026-12-16",
+   "field_id": "9adc2f69c1baf22667ba179a1ccf2f5d",
+   "field_slug": "home-panel-07",
+   "current": {
+    "asset_id": "6b230e83d1abf1ddb21059d4",
+    "url": "https://cdn.prod.website-files.com/67bf775afc4b8240e7e400a1/6b230e83d1abf1ddb21059d4_site-photo-p07__f50-34.avif"
+   }
   },
   {
    "key": "p08",
@@ -226,7 +274,13 @@
     }
    ],
    "webflow_asset": "6b230e84e45393682b24ff75",
-   "approved": "2026-12-16"
+   "approved": "2026-12-16",
+   "field_id": "b0afa29f6c540a910708188cceccfd13",
+   "field_slug": "home-panel-08",
+   "current": {
+    "asset_id": "6b230e84e45393682b24ff75",
+    "url": "https://cdn.prod.website-files.com/67bf775afc4b8240e7e400a1/6b230e84e45393682b24ff75_site-photo-p08__f50-40.avif"
+   }
   },
   {
    "key": "kids",
@@ -249,7 +303,13 @@
     }
    ],
    "webflow_asset": "6b230e859c1b669a8ed14cc9",
-   "approved": "2026-12-16"
+   "approved": "2026-12-16",
+   "field_id": "231fd3fdaf559cad5f78cb8c3fae30b0",
+   "field_slug": "ministry-card-kids",
+   "current": {
+    "asset_id": "6b230e859c1b669a8ed14cc9",
+    "url": "https://cdn.prod.website-files.com/67bf775afc4b8240e7e400a1/6b230e859c1b669a8ed14cc9_site-photo-kids__f47-28.avif"
+   }
   },
   {
    "key": "ms",
@@ -272,7 +332,13 @@
     }
    ],
    "webflow_asset": "6b230e869c1b669a8ed14d28",
-   "approved": "2026-12-16"
+   "approved": "2026-12-16",
+   "field_id": "f3f8f24f450f2f020d67f7b013a52ee4",
+   "field_slug": "ministry-card-middle-school",
+   "current": {
+    "asset_id": "6b230e869c1b669a8ed14d28",
+    "url": "https://cdn.prod.website-files.com/67bf775afc4b8240e7e400a1/6b230e869c1b669a8ed14d28_site-photo-ms__f41-44.avif"
+   }
   },
   {
    "key": "hs",
@@ -293,7 +359,13 @@
      "page": "69bc4e180ca246fcb418709f",
      "element": "24ad62ad-5cd9-763f-9f4d-abc5541ca118"
     }
-   ]
+   ],
+   "field_id": "43ae12cc798357cba18b52dcd8fec688",
+   "field_slug": "ministry-card-high-school",
+   "current": {
+    "asset_id": "67bfa31b085d4db951e687a9",
+    "url": "https://s3.amazonaws.com/webflow-prod-assets/67bf775afc4b8240e7e400a1/67bfa31b085d4db951e687a9_jg%2Bcelebration%2B2.webp"
+   }
   },
   {
    "key": "college",
@@ -320,7 +392,13 @@
     }
    ],
    "webflow_asset": "6b230e87d808da063a65dff6",
-   "approved": "2026-12-16"
+   "approved": "2026-12-16",
+   "field_id": "69b44c01d6e37da6f742c39a1fa59675",
+   "field_slug": "ministry-card-college",
+   "current": {
+    "asset_id": "6b230e87d808da063a65dff6",
+    "url": "https://cdn.prod.website-files.com/67bf775afc4b8240e7e400a1/6b230e87d808da063a65dff6_site-photo-college__f45-36.avif"
+   }
   },
   {
    "key": "groups",
@@ -347,7 +425,13 @@
     }
    ],
    "webflow_asset": "6b230e88d808da063a65e059",
-   "approved": "2026-12-16"
+   "approved": "2026-12-16",
+   "field_id": "fddbf33e4225034cd078fe87db45ad15",
+   "field_slug": "ministry-card-groups",
+   "current": {
+    "asset_id": "6b230e88d808da063a65e059",
+    "url": "https://cdn.prod.website-files.com/67bf775afc4b8240e7e400a1/6b230e88d808da063a65e059_site-photo-groups__f49-39.avif"
+   }
   },
   {
    "key": "visit",
@@ -366,7 +450,13 @@
     }
    ],
    "webflow_asset": "6b230e89b12bd8963dd3db58",
-   "approved": "2026-12-16"
+   "approved": "2026-12-16",
+   "field_id": "518bfd4fe240fb87bc361a2bf3ab0a58",
+   "field_slug": "visit-welcome",
+   "current": {
+    "asset_id": "6b230e89b12bd8963dd3db58",
+    "url": "https://cdn.prod.website-files.com/67bf775afc4b8240e7e400a1/6b230e89b12bd8963dd3db58_site-photo-visit__f54-39.avif"
+   }
   },
   {
    "key": "serveh",
@@ -379,7 +469,13 @@
      "page": "680b8e5c666fa36a584bd3ba",
      "element": "7abf0960-8508-40f3-e1c9-cb621c3db683"
     }
-   ]
+   ],
+   "field_id": "dea8a30520a2fe1537e2af3be309d7c0",
+   "field_slug": "photo",
+   "current": {
+    "asset_id": "681958bb7f83488fa4e27c32",
+    "url": "https://s3.amazonaws.com/webflow-prod-assets/67bf775afc4b8240e7e400a1/681958bb7f83488fa4e27c32_MD102698.webp"
+   }
   },
   {
    "key": "servec",
@@ -398,7 +494,13 @@
     }
    ],
    "webflow_asset": "6b230e8a47438541dc5875be",
-   "approved": "2026-12-16"
+   "approved": "2026-12-16",
+   "field_id": "b2cb608f47a89036eb196f775b4a7d46",
+   "field_slug": "next-steps-serve-card",
+   "current": {
+    "asset_id": "6b230e8a47438541dc5875be",
+    "url": "https://cdn.prod.website-files.com/67bf775afc4b8240e7e400a1/6b230e8a47438541dc5875be_site-photo-servec__f50-40.avif"
+   }
   },
   {
    "key": "kidsg",
@@ -411,7 +513,13 @@
      "page": "680b8ed36346ea5f9c8b7bcf",
      "element": "d36af363-b62b-fd66-df34-7b4dd4db3be6"
     }
-   ]
+   ],
+   "field_id": "d54384c3e7f0c56af32bb9472fa387b7",
+   "field_slug": "kids-gallery-large",
+   "current": {
+    "asset_id": "682657021837d722308e2e04",
+    "url": "https://s3.amazonaws.com/webflow-prod-assets/67bf775afc4b8240e7e400a1/682657021837d722308e2e04_Bryant-Kids-1.avif"
+   }
   },
   {
    "key": "evsq",
@@ -431,7 +539,13 @@
     }
    ],
    "webflow_asset": "6b230e8b83191b1045fa6fa6",
-   "approved": "2026-12-16"
+   "approved": "2026-12-16",
+   "field_id": "59359d63311ca279bbc14a8ea77340cf",
+   "field_slug": "events-square",
+   "current": {
+    "asset_id": "6b230e8b83191b1045fa6fa6",
+    "url": "https://cdn.prod.website-files.com/67bf775afc4b8240e7e400a1/6b230e8b83191b1045fa6fa6_site-photo-evsq__f46-32.avif"
+   }
   },
   {
    "key": "evland",
@@ -452,7 +566,13 @@
     }
    ],
    "webflow_asset": "6b230e8b611be895147e8c2c",
-   "approved": "2026-12-16"
+   "approved": "2026-12-16",
+   "field_id": "db8469dddec52680abca76651f942b71",
+   "field_slug": "events-landscape",
+   "current": {
+    "asset_id": "6b230e8b611be895147e8c2c",
+    "url": "https://cdn.prod.website-files.com/67bf775afc4b8240e7e400a1/6b230e8b611be895147e8c2c_site-photo-evland__f50-40.avif"
+   }
   },
   {
    "key": "nshead",
@@ -472,7 +592,13 @@
     }
    ],
    "webflow_asset": "6b230e8dcb4f7b878c4b71db",
-   "approved": "2026-12-16"
+   "approved": "2026-12-16",
+   "field_id": "a2443cb7946caee913a1789dc76befa0",
+   "field_slug": "next-steps-header",
+   "current": {
+    "asset_id": "6b230e8dcb4f7b878c4b71db",
+    "url": "https://cdn.prod.website-files.com/67bf775afc4b8240e7e400a1/6b230e8dcb4f7b878c4b71db_site-photo-nshead__f41-30.avif"
+   }
   },
   {
    "key": "ns101",
@@ -485,7 +611,13 @@
      "page": "680b8ea11846a7cf255d9d6b",
      "element": "85705f01-aebd-73b8-055e-21f63712d966"
     }
-   ]
+   ],
+   "field_id": "42532dc999074b38e1d2b8bed39a608e",
+   "field_slug": "next-steps-ccc-101-card",
+   "current": {
+    "asset_id": "681958bf7d336611abf10fc3",
+    "url": "https://s3.amazonaws.com/webflow-prod-assets/67bf775afc4b8240e7e400a1/681958bf7d336611abf10fc3_DSC01059.webp"
+   }
   },
   {
    "key": "nsclasses",
@@ -498,7 +630,13 @@
      "page": "680b8ea11846a7cf255d9d6b",
      "element": "378a3c70-e113-4a23-a97c-75802f8dda40"
     }
-   ]
+   ],
+   "field_id": "72f5daa370922ebbd243210ed4ca67cb",
+   "field_slug": "next-steps-classes-card",
+   "current": {
+    "asset_id": "681a716851990d345579d322",
+    "url": "https://s3.amazonaws.com/webflow-prod-assets/67bf775afc4b8240e7e400a1/681a716851990d345579d322_MD208948.webp"
+   }
   },
   {
    "key": "nslife",
@@ -517,7 +655,13 @@
     }
    ],
    "webflow_asset": "6b230e8fe45393682b25006c",
-   "approved": "2026-12-16"
+   "approved": "2026-12-16",
+   "field_id": "4ec0c0ecb33e5a5f8a490410c55e00a2",
+   "field_slug": "next-steps-life-together-card",
+   "current": {
+    "asset_id": "6b230e8fe45393682b25006c",
+    "url": "https://cdn.prod.website-files.com/67bf775afc4b8240e7e400a1/6b230e8fe45393682b25006c_site-photo-nslife__f50-40.avif"
+   }
   },
   {
    "key": "nsmissions",
@@ -530,7 +674,13 @@
      "page": "680b8ea11846a7cf255d9d6b",
      "element": "1437a915-3f75-0c3b-0a12-200b55c41f54"
     }
-   ]
+   ],
+   "field_id": "e8328e55dc5d003223fa1cef6fcc30fb",
+   "field_slug": "next-steps-missions-card",
+   "current": {
+    "asset_id": "6835fd420e35b1ae651c31c5",
+    "url": "https://s3.amazonaws.com/webflow-prod-assets/67bf775afc4b8240e7e400a1/6835fd420e35b1ae651c31c5_missions.avif"
+   }
   },
   {
    "key": "kidshead",
@@ -549,7 +699,13 @@
     }
    ],
    "webflow_asset": "6b230e8f578c357c07136c1a",
-   "approved": "2026-12-16"
+   "approved": "2026-12-16",
+   "field_id": "5ba2a81588f80a7300427406262b2d9a",
+   "field_slug": "kids-header",
+   "current": {
+    "asset_id": "6b230e8f578c357c07136c1a",
+    "url": "https://cdn.prod.website-files.com/67bf775afc4b8240e7e400a1/6b230e8f578c357c07136c1a_site-photo-kidshead__f43-43.avif"
+   }
   },
   {
    "key": "kidsg2",
@@ -562,7 +718,13 @@
      "page": "680b8ed36346ea5f9c8b7bcf",
      "element": "d36af363-b62b-fd66-df34-7b4dd4db3bea"
     }
-   ]
+   ],
+   "field_id": "761f640b23c029fbfd13521862efcb38",
+   "field_slug": "kids-gallery-2",
+   "current": {
+    "asset_id": "68265702868fa00b42b09e6a",
+    "url": "https://s3.amazonaws.com/webflow-prod-assets/67bf775afc4b8240e7e400a1/68265702868fa00b42b09e6a_Bryant-Kids-3.avif"
+   }
   },
   {
    "key": "kidsg3",
@@ -581,7 +743,13 @@
     }
    ],
    "webflow_asset": "6b230e90e6bc5fbee247d4a2",
-   "approved": "2026-12-16"
+   "approved": "2026-12-16",
+   "field_id": "afbc0cacf7e19f6a95e39c73b7a6f4d3",
+   "field_slug": "kids-gallery-3",
+   "current": {
+    "asset_id": "6b230e90e6bc5fbee247d4a2",
+    "url": "https://cdn.prod.website-files.com/67bf775afc4b8240e7e400a1/6b230e90e6bc5fbee247d4a2_site-photo-kidsg3__f50-40.avif"
+   }
   },
   {
    "key": "kidsg4",
@@ -594,7 +762,13 @@
      "page": "680b8ed36346ea5f9c8b7bcf",
      "element": "d36af363-b62b-fd66-df34-7b4dd4db3bf2"
     }
-   ]
+   ],
+   "field_id": "6c2a79e8493cc2d0644ddfc075b5965f",
+   "field_slug": "kids-gallery-4",
+   "current": {
+    "asset_id": "68265700840bfc30a6c5ea67",
+    "url": "https://s3.amazonaws.com/webflow-prod-assets/67bf775afc4b8240e7e400a1/68265700840bfc30a6c5ea67_Bryant-Kids-5.avif"
+   }
   },
   {
    "key": "kidsg5",
@@ -607,7 +781,13 @@
      "page": "680b8ed36346ea5f9c8b7bcf",
      "element": "d36af363-b62b-fd66-df34-7b4dd4db3bf6"
     }
-   ]
+   ],
+   "field_id": "e9e915afa49ad8e804da92db6d6e0b28",
+   "field_slug": "kids-gallery-5",
+   "current": {
+    "asset_id": "682657006e77795a4e04d615",
+    "url": "https://s3.amazonaws.com/webflow-prod-assets/67bf775afc4b8240e7e400a1/682657006e77795a4e04d615_Bryant-Kids-2.avif"
+   }
   },
   {
    "key": "dedsq",
@@ -620,7 +800,13 @@
      "page": "680b8ed36346ea5f9c8b7bcf",
      "element": "28d1d56f-97c7-e03e-2229-47e2de3d4296"
     }
-   ]
+   ],
+   "field_id": "771c6f4b29aed858b4bdb9f5384dfac3",
+   "field_slug": "kids-dedication-square",
+   "current": {
+    "asset_id": "681958bcb9c0de6f26f6bb33",
+    "url": "https://s3.amazonaws.com/webflow-prod-assets/67bf775afc4b8240e7e400a1/681958bcb9c0de6f26f6bb33_MD102694.webp"
+   }
   },
   {
    "key": "dedland",
@@ -639,7 +825,13 @@
     }
    ],
    "webflow_asset": "6b230e9138dc235511310772",
-   "approved": "2026-12-16"
+   "approved": "2026-12-16",
+   "field_id": "63dbf9799a16588c2cab083f3c2282aa",
+   "field_slug": "kids-dedication-landscape",
+   "current": {
+    "asset_id": "6b230e9138dc235511310772",
+    "url": "https://cdn.prod.website-files.com/67bf775afc4b8240e7e400a1/6b230e9138dc235511310772_site-photo-dedland__f44-25.avif"
+   }
   },
   {
    "key": "mssun",
@@ -652,7 +844,13 @@
      "page": "69bc4e180ca246fcb418709f",
      "element": "6078417d-8996-0832-2d1f-a9bab4d829b2"
     }
-   ]
+   ],
+   "field_id": "94834770c34cc980213b9963bdbe928e",
+   "field_slug": "youth-ms-sunday-mornings",
+   "current": {
+    "asset_id": "68265e60608f180b4f9d32e1",
+    "url": "https://s3.amazonaws.com/webflow-prod-assets/67bf775afc4b8240e7e400a1/68265e60608f180b4f9d32e1_MD201546.avif"
+   }
   },
   {
    "key": "mswtc",
@@ -665,7 +863,13 @@
      "page": "69bc4e180ca246fcb418709f",
      "element": "6078417d-8996-0832-2d1f-a9bab4d829bf"
     }
-   ]
+   ],
+   "field_id": "d081a91492eaa9c134d4ec6afd69bd2b",
+   "field_slug": "youth-ms-worship-teaching-community",
+   "current": {
+    "asset_id": "68265e5fb81589862c6c6348",
+    "url": "https://s3.amazonaws.com/webflow-prod-assets/67bf775afc4b8240e7e400a1/68265e5fb81589862c6c6348_MD209633.avif"
+   }
   },
   {
    "key": "msg1",
@@ -678,7 +882,13 @@
      "page": "69bc4e180ca246fcb418709f",
      "element": "6078417d-8996-0832-2d1f-a9bab4d829d5"
     }
-   ]
+   ],
+   "field_id": "39fc5585234d5d18e5e002169e919bd0",
+   "field_slug": "youth-ms-gallery-large",
+   "current": {
+    "asset_id": "68265e5e9370fb937315d7f4",
+    "url": "https://s3.amazonaws.com/webflow-prod-assets/67bf775afc4b8240e7e400a1/68265e5e9370fb937315d7f4_MD202612.avif"
+   }
   },
   {
    "key": "msg2",
@@ -691,7 +901,13 @@
      "page": "69bc4e180ca246fcb418709f",
      "element": "6078417d-8996-0832-2d1f-a9bab4d829d9"
     }
-   ]
+   ],
+   "field_id": "48eddc2ac706081ef0fb9d8d99744bfe",
+   "field_slug": "youth-ms-gallery-2",
+   "current": {
+    "asset_id": "68265e601f821daf5d7769be",
+    "url": "https://s3.amazonaws.com/webflow-prod-assets/67bf775afc4b8240e7e400a1/68265e601f821daf5d7769be_MD100995.avif"
+   }
   },
   {
    "key": "msg3",
@@ -704,7 +920,13 @@
      "page": "69bc4e180ca246fcb418709f",
      "element": "6078417d-8996-0832-2d1f-a9bab4d829dc"
     }
-   ]
+   ],
+   "field_id": "2a8e42f6d553b9d148b42a3c4a7314f7",
+   "field_slug": "youth-ms-gallery-3",
+   "current": {
+    "asset_id": "68265e5e78650a72b2edeeec",
+    "url": "https://s3.amazonaws.com/webflow-prod-assets/67bf775afc4b8240e7e400a1/68265e5e78650a72b2edeeec_MD202154.avif"
+   }
   },
   {
    "key": "msg4",
@@ -724,7 +946,13 @@
     }
    ],
    "webflow_asset": "6b230e92a6afa8a88bd8bd98",
-   "approved": "2026-12-16"
+   "approved": "2026-12-16",
+   "field_id": "723d25c99e607dcd092c22cb3f753806",
+   "field_slug": "youth-ms-gallery-4",
+   "current": {
+    "asset_id": "6b230e92a6afa8a88bd8bd98",
+    "url": "https://cdn.prod.website-files.com/67bf775afc4b8240e7e400a1/6b230e92a6afa8a88bd8bd98_site-photo-msg4__f72-40.avif"
+   }
   },
   {
    "key": "msg5",
@@ -737,7 +965,13 @@
      "page": "69bc4e180ca246fcb418709f",
      "element": "6078417d-8996-0832-2d1f-a9bab4d829e2"
     }
-   ]
+   ],
+   "field_id": "710b39a779ea6c47432424f8178c1650",
+   "field_slug": "youth-ms-gallery-5",
+   "current": {
+    "asset_id": "68265e5f829e6e44ae1dcda5",
+    "url": "https://s3.amazonaws.com/webflow-prod-assets/67bf775afc4b8240e7e400a1/68265e5f829e6e44ae1dcda5_MD100948.avif"
+   }
   },
   {
    "key": "hssun",
@@ -756,7 +990,13 @@
     }
    ],
    "webflow_asset": "6b230e93db9499ac06346914",
-   "approved": "2026-12-16"
+   "approved": "2026-12-16",
+   "field_id": "23467ea5e50796343578d11a78e72c18",
+   "field_slug": "youth-hs-sunday-nights",
+   "current": {
+    "asset_id": "6b230e93db9499ac06346914",
+    "url": "https://cdn.prod.website-files.com/67bf775afc4b8240e7e400a1/6b230e93db9499ac06346914_site-photo-hssun__f50-40.avif"
+   }
   },
   {
    "key": "hscg",
@@ -769,7 +1009,13 @@
      "page": "69bc4e180ca246fcb418709f",
      "element": "24ad62ad-5cd9-763f-9f4d-abc5541ca142"
     }
-   ]
+   ],
+   "field_id": "db0eee6e8af01814b377fc4902321fc0",
+   "field_slug": "youth-hs-community-groups",
+   "current": {
+    "asset_id": "68265d32f9d53140c344cd4a",
+    "url": "https://s3.amazonaws.com/webflow-prod-assets/67bf775afc4b8240e7e400a1/68265d32f9d53140c344cd4a_MD209200.avif"
+   }
   },
   {
    "key": "hsg1",
@@ -782,7 +1028,13 @@
      "page": "69bc4e180ca246fcb418709f",
      "element": "24ad62ad-5cd9-763f-9f4d-abc5541ca179"
     }
-   ]
+   ],
+   "field_id": "e272db98cba009cace634b952c4340cc",
+   "field_slug": "youth-hs-gallery-large",
+   "current": {
+    "asset_id": "68265a1fe77ec3a074fc11fb",
+    "url": "https://s3.amazonaws.com/webflow-prod-assets/67bf775afc4b8240e7e400a1/68265a1fe77ec3a074fc11fb_MD109669.avif"
+   }
   },
   {
    "key": "hsg2",
@@ -801,7 +1053,13 @@
     }
    ],
    "webflow_asset": "6b230e943566dbccd0c2f281",
-   "approved": "2026-12-16"
+   "approved": "2026-12-16",
+   "field_id": "b6b1145495be5a253ecfa7843740c569",
+   "field_slug": "youth-hs-gallery-2",
+   "current": {
+    "asset_id": "6b230e943566dbccd0c2f281",
+    "url": "https://cdn.prod.website-files.com/67bf775afc4b8240e7e400a1/6b230e943566dbccd0c2f281_site-photo-hsg2__f54-29.avif"
+   }
   },
   {
    "key": "hsg3",
@@ -814,7 +1072,13 @@
      "page": "69bc4e180ca246fcb418709f",
      "element": "24ad62ad-5cd9-763f-9f4d-abc5541ca180"
     }
-   ]
+   ],
+   "field_id": "b26a1b993c6e1d7fe29c053dec7634e6",
+   "field_slug": "youth-hs-gallery-3",
+   "current": {
+    "asset_id": "68265b5c6e77795a4e0772c0",
+    "url": "https://s3.amazonaws.com/webflow-prod-assets/67bf775afc4b8240e7e400a1/68265b5c6e77795a4e0772c0_MD109196.avif"
+   }
   },
   {
    "key": "hsg4",
@@ -833,7 +1097,13 @@
     }
    ],
    "webflow_asset": "6b230e95202d00db55227828",
-   "approved": "2026-12-16"
+   "approved": "2026-12-16",
+   "field_id": "7e503223f3c8aa37c76f2258f998f964",
+   "field_slug": "youth-hs-gallery-4",
+   "current": {
+    "asset_id": "6b230e95202d00db55227828",
+    "url": "https://cdn.prod.website-files.com/67bf775afc4b8240e7e400a1/6b230e95202d00db55227828_site-photo-hsg4__f43-38.avif"
+   }
   },
   {
    "key": "hsg5",
@@ -846,7 +1116,13 @@
      "page": "69bc4e180ca246fcb418709f",
      "element": "24ad62ad-5cd9-763f-9f4d-abc5541ca186"
     }
-   ]
+   ],
+   "field_id": "c525616e33497528a8d947bffff3b38f",
+   "field_slug": "youth-hs-gallery-5",
+   "current": {
+    "asset_id": "68265b5c406ed5f1a8478681",
+    "url": "https://s3.amazonaws.com/webflow-prod-assets/67bf775afc4b8240e7e400a1/68265b5c406ed5f1a8478681_MD109257.avif"
+   }
   },
   {
    "key": "care",
@@ -865,7 +1141,15 @@
     }
    ],
    "webflow_asset": "6b230e973d9d2f6424ea1297",
-   "approved": "2026-12-16"
+   "approved": "2026-12-16",
+   "field_id": "0385dd776f7bca787b6b493abbe20cbf",
+   "field_slug": "renewal-join-a-group",
+   "current": {
+    "asset_id": "6b230e973d9d2f6424ea1297",
+    "url": "https://cdn.prod.website-files.com/67bf775afc4b8240e7e400a1/6b230e973d9d2f6424ea1297_site-photo-care__f50-40.avif"
+   }
   }
- ]
+ ],
+ "collection_id": "6b22c46a7a3c14bc45dc5337",
+ "item_id": "6b22c4ad1a296dd8c3d930ec"
 }

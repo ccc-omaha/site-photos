@@ -1,0 +1,5 @@
+{
+ "generated": null,
+ "note": "Seasonal options are added here by Claude during a refresh. Each entry: key -> list of {src, focus, alt, gallery}.",
+ "options": {}
+}

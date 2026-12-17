@@ -1,0 +1,383 @@
+{
+ "site_id": "67bf775afc4b8240e7e400a1",
+ "collection_id": "6b22c46a7a3c14bc45dc5337",
+ "item_id": "6b22c4ad1a296dd8c3d930ec",
+ "spots": [
+  {
+   "key": "hero",
+   "title": "This Week's Message",
+   "where": "Home hero, also the Next Steps \"Get Baptized\" card",
+   "width": 2000,
+   "field_slug": "home-this-week-s-message",
+   "page": "Home"
+  },
+  {
+   "key": "p01",
+   "title": "Panel 01",
+   "where": "Home and About, \"We are all for Jesus\" panel",
+   "width": 2000,
+   "field_slug": "home-panel-01",
+   "page": "Home"
+  },
+  {
+   "key": "p02",
+   "title": "Panel 02",
+   "where": "Home and About, \"We are all for Jesus\" panel",
+   "width": 2000,
+   "field_slug": "home-panel-02",
+   "page": "Home"
+  },
+  {
+   "key": "p03",
+   "title": "Panel 03",
+   "where": "Home and About, \"We are all for Jesus\" panel",
+   "width": 2000,
+   "field_slug": "home-panel-03",
+   "page": "Home"
+  },
+  {
+   "key": "p04",
+   "title": "Panel 04",
+   "where": "Home and About, \"We are all for Jesus\" panel",
+   "width": 2000,
+   "field_slug": "home-panel-04",
+   "page": "Home"
+  },
+  {
+   "key": "p05",
+   "title": "Panel 05",
+   "where": "Home and About, \"We are all for Jesus\" panel",
+   "width": 2000,
+   "field_slug": "home-panel-05",
+   "page": "Home"
+  },
+  {
+   "key": "p06",
+   "title": "Panel 06",
+   "where": "Home and About, \"We are all for Jesus\" panel",
+   "width": 2000,
+   "field_slug": "home-panel-06",
+   "page": "Home"
+  },
+  {
+   "key": "p07",
+   "title": "Panel 07",
+   "where": "Home and About, \"We are all for Jesus\" panel",
+   "width": 2000,
+   "field_slug": "home-panel-07",
+   "page": "Home"
+  },
+  {
+   "key": "p08",
+   "title": "Panel 08",
+   "where": "Home and About, \"We are all for Jesus\" panel",
+   "width": 2000,
+   "field_slug": "home-panel-08",
+   "page": "Home"
+  },
+  {
+   "key": "kids",
+   "title": "Kids card",
+   "where": "Home card, Plan a Visit card",
+   "width": 1200,
+   "field_slug": "ministry-card-kids",
+   "page": "Home"
+  },
+  {
+   "key": "ms",
+   "title": "Middle School card",
+   "where": "Home card, Youth page header",
+   "width": 2000,
+   "field_slug": "ministry-card-middle-school",
+   "page": "Home"
+  },
+  {
+   "key": "hs",
+   "title": "High School card",
+   "where": "Home card, Plan a Visit card, Youth page header",
+   "width": 2000,
+   "field_slug": "ministry-card-high-school",
+   "page": "Home"
+  },
+  {
+   "key": "college",
+   "title": "College card",
+   "where": "Home card, Plan a Visit card, College page header",
+   "width": 2000,
+   "field_slug": "ministry-card-college",
+   "page": "Home"
+  },
+  {
+   "key": "groups",
+   "title": "Groups card",
+   "where": "Home card, Plan a Visit card, Groups page header",
+   "width": 2000,
+   "field_slug": "ministry-card-groups",
+   "page": "Home"
+  },
+  {
+   "key": "visit",
+   "title": "We'd Love to Welcome You",
+   "where": "Plan a Visit page",
+   "width": 1200,
+   "field_slug": "visit-welcome",
+   "page": "Plan a Visit"
+  },
+  {
+   "key": "servec",
+   "title": "Serve with CCC card",
+   "where": "Next Steps card grid",
+   "width": 1200,
+   "field_slug": "next-steps-serve-card",
+   "page": "Next Steps"
+  },
+  {
+   "key": "nshead",
+   "title": "Next Steps header",
+   "where": "Top of the Next Steps page",
+   "width": 2000,
+   "field_slug": "next-steps-header",
+   "page": "Next Steps"
+  },
+  {
+   "key": "ns101",
+   "title": "CCC 101 card",
+   "where": "Next Steps card grid",
+   "width": 1200,
+   "field_slug": "next-steps-ccc-101-card",
+   "page": "Next Steps"
+  },
+  {
+   "key": "nsclasses",
+   "title": "Classes & Events card",
+   "where": "Next Steps card grid",
+   "width": 1200,
+   "field_slug": "next-steps-classes-card",
+   "page": "Next Steps"
+  },
+  {
+   "key": "nslife",
+   "title": "We Do Life Together card",
+   "where": "Next Steps card grid (same photo as home Panel 04 today)",
+   "width": 1200,
+   "field_slug": "next-steps-life-together-card",
+   "page": "Next Steps"
+  },
+  {
+   "key": "nsmissions",
+   "title": "Global & Local Missions card",
+   "where": "Next Steps card grid, also the Missions page header",
+   "width": 1200,
+   "field_slug": "next-steps-missions-card",
+   "page": "Next Steps"
+  },
+  {
+   "key": "evsq",
+   "title": "Classes & Events, square photo",
+   "where": "Classes & Events page intro",
+   "width": 1200,
+   "field_slug": "events-square",
+   "page": "Classes & Events"
+  },
+  {
+   "key": "evland",
+   "title": "Classes & Events, landscape photo",
+   "where": "Classes & Events page intro",
+   "width": 1200,
+   "field_slug": "events-landscape",
+   "page": "Classes & Events"
+  },
+  {
+   "key": "kidsg",
+   "title": "Gallery, large photo",
+   "where": "Kids page photo gallery",
+   "width": 1600,
+   "field_slug": "kids-gallery-large",
+   "page": "Kids"
+  },
+  {
+   "key": "kidshead",
+   "title": "Kids header",
+   "where": "Top of the Kids page",
+   "width": 2000,
+   "field_slug": "kids-header",
+   "page": "Kids"
+  },
+  {
+   "key": "kidsg2",
+   "title": "Gallery, photo 2",
+   "where": "Kids page photo gallery",
+   "width": 1000,
+   "field_slug": "kids-gallery-2",
+   "page": "Kids"
+  },
+  {
+   "key": "kidsg3",
+   "title": "Gallery, photo 3",
+   "where": "Kids page photo gallery",
+   "width": 1000,
+   "field_slug": "kids-gallery-3",
+   "page": "Kids"
+  },
+  {
+   "key": "kidsg4",
+   "title": "Gallery, photo 4",
+   "where": "Kids page photo gallery",
+   "width": 1000,
+   "field_slug": "kids-gallery-4",
+   "page": "Kids"
+  },
+  {
+   "key": "kidsg5",
+   "title": "Gallery, photo 5",
+   "where": "Kids page photo gallery",
+   "width": 1000,
+   "field_slug": "kids-gallery-5",
+   "page": "Kids"
+  },
+  {
+   "key": "dedsq",
+   "title": "Parent & Child Dedication, square photo",
+   "where": "Kids page, dedication section",
+   "width": 1200,
+   "field_slug": "kids-dedication-square",
+   "page": "Kids"
+  },
+  {
+   "key": "dedland",
+   "title": "Parent & Child Dedication, landscape photo",
+   "where": "Kids page, dedication section",
+   "width": 1200,
+   "field_slug": "kids-dedication-landscape",
+   "page": "Kids"
+  },
+  {
+   "key": "mssun",
+   "title": "Middle School: Sunday Mornings",
+   "where": "Youth page, middle school section",
+   "width": 1200,
+   "field_slug": "youth-ms-sunday-mornings",
+   "page": "Youth"
+  },
+  {
+   "key": "mswtc",
+   "title": "Middle School: Worship, Teaching, Community",
+   "where": "Youth page, middle school section",
+   "width": 1200,
+   "field_slug": "youth-ms-worship-teaching-community",
+   "page": "Youth"
+  },
+  {
+   "key": "msg1",
+   "title": "Middle School gallery, large photo",
+   "where": "Youth page, middle school gallery",
+   "width": 1600,
+   "field_slug": "youth-ms-gallery-large",
+   "page": "Youth"
+  },
+  {
+   "key": "msg2",
+   "title": "Middle School gallery, photo 2",
+   "where": "Youth page, middle school gallery",
+   "width": 1000,
+   "field_slug": "youth-ms-gallery-2",
+   "page": "Youth"
+  },
+  {
+   "key": "msg3",
+   "title": "Middle School gallery, photo 3",
+   "where": "Youth page, middle school gallery",
+   "width": 1000,
+   "field_slug": "youth-ms-gallery-3",
+   "page": "Youth"
+  },
+  {
+   "key": "msg4",
+   "title": "Middle School gallery, photo 4",
+   "where": "Youth page, middle school gallery",
+   "width": 1000,
+   "field_slug": "youth-ms-gallery-4",
+   "page": "Youth"
+  },
+  {
+   "key": "msg5",
+   "title": "Middle School gallery, photo 5",
+   "where": "Youth page, middle school gallery",
+   "width": 1000,
+   "field_slug": "youth-ms-gallery-5",
+   "page": "Youth"
+  },
+  {
+   "key": "hssun",
+   "title": "High School: Sunday Nights",
+   "where": "Youth page, high school section",
+   "width": 1200,
+   "field_slug": "youth-hs-sunday-nights",
+   "page": "Youth"
+  },
+  {
+   "key": "hscg",
+   "title": "High School: Community Groups",
+   "where": "Youth page, high school section",
+   "width": 1200,
+   "field_slug": "youth-hs-community-groups",
+   "page": "Youth"
+  },
+  {
+   "key": "hsg1",
+   "title": "High School gallery, large photo",
+   "where": "Youth page, high school gallery",
+   "width": 1600,
+   "field_slug": "youth-hs-gallery-large",
+   "page": "Youth"
+  },
+  {
+   "key": "hsg2",
+   "title": "High School gallery, photo 2",
+   "where": "Youth page, high school gallery",
+   "width": 1000,
+   "field_slug": "youth-hs-gallery-2",
+   "page": "Youth"
+  },
+  {
+   "key": "hsg3",
+   "title": "High School gallery, photo 3",
+   "where": "Youth page, high school gallery",
+   "width": 1000,
+   "field_slug": "youth-hs-gallery-3",
+   "page": "Youth"
+  },
+  {
+   "key": "hsg4",
+   "title": "High School gallery, photo 4",
+   "where": "Youth page, high school gallery",
+   "width": 1000,
+   "field_slug": "youth-hs-gallery-4",
+   "page": "Youth"
+  },
+  {
+   "key": "hsg5",
+   "title": "High School gallery, photo 5",
+   "where": "Youth page, high school gallery (the current photo also appears in the Sunday Nights section)",
+   "width": 1000,
+   "field_slug": "youth-hs-gallery-5",
+   "page": "Youth"
+  },
+  {
+   "key": "serveh",
+   "title": "Serve header",
+   "where": "Serve page",
+   "width": 2000,
+   "field_slug": "photo",
+   "page": "Serve"
+  },
+  {
+   "key": "care",
+   "title": "Join a Renewal Group",
+   "where": "Renewal & Care page",
+   "width": 1200,
+   "field_slug": "renewal-join-a-group",
+   "page": "Renewal & Care"
+  }
+ ]
+}

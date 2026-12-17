@@ -1,0 +1,9 @@
+{
+  "name": "ccc-site-photos",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0",
+    "sharp": "^0.33.5"
+  }
+}
