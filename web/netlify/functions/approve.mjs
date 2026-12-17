@@ -4,6 +4,7 @@ import { checkPass } from "../../lib/auth.mjs";
 import sharp from "sharp";
 import { SPOTS, getItem, uploadAsset, setSpotPhoto } from "../../lib/webflow.mjs";
 import { getStore } from "@netlify/blobs";
+import { describe } from "../../lib/describe.mjs";
 
 const SIZES = ["O", "X5", "X4", "X3", "X2", "XL", "L"];
 
@@ -40,7 +41,9 @@ export default async (req) => {
   const denied = checkPass(req); if (denied) return denied;
   if (req.method !== "POST") return new Response("POST only", { status: 405 });
   try {
-    const { key, source, focus, alt, by } = await req.json();
+    const body = await req.json();
+    const { key, source, focus, by, gallery } = body;
+    let alt = (body.alt || "").trim();
     const spot = SPOTS.spots.find((s) => s.key === key);
     if (!spot) throw new Error("Unknown photo spot.");
     const item = await getItem();
@@ -51,6 +54,7 @@ export default async (req) => {
       image = { fileId: source.revert.fileId, url: source.revert.url, alt: source.revert.alt ?? null };
     } else {
       const raw = await fetchBytes(source);
+      if (!alt) alt = await describe(raw, { gallery, spotTitle: spot.title });
       // Auto-rotate, strip camera and GPS data (sharp drops metadata by default), resize, AVIF.
       let img = sharp(raw, { failOn: "none" }).rotate();
       const meta = await img.metadata();

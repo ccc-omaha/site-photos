@@ -75,6 +75,9 @@
   .sgrid button[aria-pressed="true"]{border-color:var(--blue)}
   .sgrid img{width:100%;height:100%;object-fit:cover;display:block}
   .srcline{font-size:.8rem;color:var(--muted);padding:0 1rem .3rem}
+  .prev{display:flex;align-items:center;gap:.6rem;padding:.2rem 1rem .9rem;font-size:.85rem;color:var(--muted)}
+  .prev img{width:56px;height:40px;object-fit:cover;border-radius:4px;border:1px solid var(--line)}
+  .prev .btn{margin-left:auto;padding:.3rem .7rem;font-size:.85rem}
   .loading{padding:3rem;text-align:center;color:var(--muted)}
   @media (max-width:760px){.dlg{grid-template-columns:1fr}.dlg .left{border-right:none;border-bottom:1px solid var(--line)}}
   @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
@@ -84,7 +87,7 @@
 <a class="skip" href="#main">Skip to photo spots</a>
 <header>
   <h1>Site Photos</h1>
-  <p>Every swappable photo on cccomaha.org. Swap one any time, or pick from seasonal options when a refresh comes up. Changes go live on the site in about a minute, and every swap can be undone.</p>
+  <p>Every swappable photo on cccomaha.org. Swap one any time, or pick from seasonal options when a refresh comes up. Changes go live on the site in about a minute, and every swap can be undone with Put it back.</p>
 </header>
 <nav aria-label="Filter by page" id="filters"></nav>
 <main id="main"><div class="loading" role="status">Loading photo spots…</div></main>
@@ -123,8 +126,8 @@
         <div><div class="pv wide"><img id="pvWide" alt=""></div><div class="pvlabel">Desktop</div></div>
         <div><div class="pv tall"><img id="pvTall" alt=""></div><div class="pvlabel">Phone</div></div>
       </div>
-      <label for="alt">Describe the photo (for screen readers)</label>
-      <input id="alt" type="text" required placeholder="e.g. Students worshipping at Fall Retreat">
+      <label for="alt">Description for screen readers <span class="hint">(optional)</span></label>
+      <input id="alt" type="text" placeholder="Leave blank and it gets written for you">
       <div class="status" id="dlgStatus" role="status" aria-live="polite"></div>
       <div class="row">
         <button type="button" class="btn ghost" id="cancel">Cancel</button>
@@ -182,7 +185,7 @@ function card(s){
       ${show?`<button type="button" class="btn" data-act="useopt" data-k="${s.key}">Use this one</button>`:""}
       <button type="button" class="btn ${show?"ghost":""}" data-act="swap" data-k="${s.key}">Swap photo</button>
     </div>
-    ${s.history?.length?`<details><summary>Recent changes</summary><ul>${s.history.map((h,n)=>`<li>${new Date(h.at).toLocaleDateString()}${h.previous?` · <a href="#" data-act="revert" data-k="${s.key}" data-n="${n}">Put back the photo from before</a>`:""}</li>`).join("")}</ul></details>`:""}
+    ${s.previous?`<div class="prev"><img src="${esc(s.previous.url)}" alt="" style="object-position:${focusOf(s.previous.url)}"><span>Previous photo</span><button type="button" class="btn ghost" data-act="putback" data-k="${s.key}">Put it back</button></div>`:""}
   </article>`;
 }
 
@@ -194,8 +197,8 @@ document.addEventListener("click",e=>{
   if(act==="prev"||act==="next"){const n=s.options.length;s._viewOpt=true;s._opt=((s._opt??0)+(act==="next"?1:n-1))%n;rerender(s);return}
   if(act==="live"){s._viewOpt=false;rerender(s);return}
   if(act==="swap"){openSwap(s);return}
-  if(act==="useopt"){const o=s.options[s._opt??0];openSwap(s,{url:o.page||o.src,preview:o.src,focus:o.focus,alt:o.alt});return}
-  if(act==="revert"){e.preventDefault();const h=s.history[+b.dataset.n];if(confirm(`Put the earlier photo back in "${s.title}"? It goes live right away.`))approve(s,{revert:h.previous},null,h.previous.alt)}
+  if(act==="useopt"){const o=s.options[s._opt??0];openSwap(s,{url:o.page||o.src,preview:o.src,focus:o.focus,alt:o.alt,gallery:o.gallery});return}
+  if(act==="putback"){b.disabled=true;b.textContent="Putting it back…";approve(s,{revert:s.previous},null,s.previous.alt)}
 });
 function rerender(s){const el=$("#spot-"+s.key);el.outerHTML=card(s);const n=$("#spot-"+s.key+" [data-act]");n&&n.focus()}
 
@@ -204,7 +207,7 @@ function openSwap(s,preset){
   $("#dlgTitle").textContent="Swap photo: "+s.title;$("#dlgWhere").textContent=s.where;
   $("#smug").value="";$("#file").value="";$("#alt").value=preset?.alt||"";$("#dlgStatus").textContent="";$("#dlgStatus").className="status";
   setPreview(null);
-  if(preset){src={url:preset.url};if(!preset.alt)status("Click the main person's face, then describe the photo.");const f=(preset.focus||"50% 40%").split(" ").map(v=>parseFloat(v)/100);focus={x:f[0],y:f[1]};setPreview(preset.preview)}
+  if(preset){src={url:preset.url,gallery:preset.gallery};if(!preset.alt)status("Click the main person's face, then Make it live.");const f=(preset.focus||"50% 40%").split(" ").map(v=>parseFloat(v)/100);focus={x:f[0],y:f[1]};setPreview(preset.preview)}
   fillGalSelect(s);
   $("#dlg").showModal();
 }
@@ -217,7 +220,7 @@ function updateFocus(){
   $("#pvWide").style.objectPosition=p;$("#pvTall").style.objectPosition=p;
   $("#dot").style.left=(focus.x*100)+"%";$("#dot").style.top=(focus.y*100)+"%";
 }
-function validate(){$("#go").disabled=!(src&&$("#alt").value.trim())}
+function validate(){$("#go").disabled=!src}
 $("#alt").addEventListener("input",validate);
 $("#picker").addEventListener("click",e=>{if(!src)return;const r=$("#pickImg").getBoundingClientRect();focus={x:Math.min(1,Math.max(0,(e.clientX-r.left)/r.width)),y:Math.min(1,Math.max(0,(e.clientY-r.top)/r.height))};updateFocus()});
 $("#picker").addEventListener("keydown",e=>{const d={ArrowLeft:[-.03,0],ArrowRight:[.03,0],ArrowUp:[0,-.03],ArrowDown:[0,.03]}[e.key];if(!d||!src)return;e.preventDefault();focus={x:Math.min(1,Math.max(0,focus.x+d[0])),y:Math.min(1,Math.max(0,focus.y+d[1]))};updateFocus()});
@@ -238,12 +241,12 @@ $("#go").addEventListener("click",()=>approve(active,src,focus,$("#alt").value.t
 async function approve(s,source,f,alt){
   const inDlg=$("#dlg").open; if(inDlg){$("#go").disabled=true;status("Processing and publishing… this takes a few seconds.")}
   try{
-    const r=await api("/api/approve",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({key:s.key,source,focus:f,alt})});
+    const r=await api("/api/approve",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({key:s.key,source,focus:f,alt,gallery:source?.gallery})});
     const j=await r.json();if(!r.ok||j.error)throw new Error(j.error||"Something went wrong.");
     lastChange={s,previous:j.previous};
-    s.current=j.image;s._viewOpt=false;(s.history??=[]).unshift({at:new Date().toISOString(),previous:j.previous,next:j.image});
+    s.current=j.image;s.previous=j.previous;s._viewOpt=false;
     if(inDlg)$("#dlg").close();rerender(s);
-    toast(`"${s.title}" is updated. It shows on cccomaha.org within a minute.`);
+    toast(`"${s.title}" is updated${source.revert?"":j.image.alt?` (described as “${j.image.alt}”)`:""}. Live on cccomaha.org within a minute.`);
   }catch(err){if(inDlg){status(err.message,"err");$("#go").disabled=false}else alert(err.message)}
 }
 function toast(msg){$("#toastMsg").textContent=msg;$("#toast").style.display="flex";clearTimeout(toast.t);toast.t=setTimeout(()=>$("#toast").style.display="none",12000)}
@@ -304,8 +307,8 @@ async function showGal(url){
   g.innerHTML=ph.length?ph.map((p,n)=>`<button type="button" role="listitem" aria-pressed="false" data-n="${n}" aria-label="Photo ${n+1} from ${esc(gal?.title)}"><img src="${esc(p.thumb)}" alt="" loading="lazy"></button>`).join(""):`<p class="hint">No photos found in this gallery.</p>`;
   g.onclick=e=>{const b=e.target.closest("button[data-n]");if(!b)return;
     g.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");
-    const p=ph[+b.dataset.n];$("#smug").value="";$("#file").value="";src={url:p.page};focus={x:.5,y:.4};setPreview(p.large);
-    status("Now click the main person's face in the big preview.")};
+    const p=ph[+b.dataset.n];$("#smug").value="";$("#file").value="";src={url:p.page,gallery:gal?.title};focus={x:.5,y:.4};setPreview(p.large);
+    status("Now click the main person's face, then Make it live.")};
 }
 $("#galSel").addEventListener("change",e=>showGal(e.target.value));
 load().then(loadSmug);

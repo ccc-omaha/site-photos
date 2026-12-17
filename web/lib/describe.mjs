@@ -1,0 +1,41 @@
+import sharp from "sharp";
+// Writes the screen-reader description automatically.
+// Uses Claude through Netlify AI Gateway when available (Netlify sets ANTHROPIC_API_KEY / ANTHROPIC_BASE_URL);
+// otherwise falls back to a description built from the SmugMug gallery name.
+const MODELS = ["claude-haiku-4-5", "claude-sonnet-4-5"];
+
+export function fallbackAlt(gallery, spotTitle) {
+  const g = (gallery || "").replace(/\b\d{1,2} \d{1,2} \d{2}\b/g, "").replace(/\s+/g, " ").trim();
+  const nice = g ? g.toLowerCase().replace(/\b\w/g, (c) => c.toUpperCase()) : "";
+  if (/^(January|February|March|April|May|June|July|August|September|October|November|December) \d+$/i.test(nice)) return "People gathered for Sunday worship at Christ Community Church";
+  return nice ? `${nice} at Christ Community Church` : `${spotTitle} photo at Christ Community Church`;
+}
+
+export async function describe(buffer, { gallery, spotTitle } = {}) {
+  const key = process.env.ANTHROPIC_API_KEY;
+  if (key) {
+    try {
+      const jpg = await sharp(buffer, { failOn: "none" }).rotate().resize({ width: 800, withoutEnlargement: true }).jpeg({ quality: 75 }).toBuffer();
+      const base = (process.env.ANTHROPIC_BASE_URL || "https://api.anthropic.com").replace(/\/$/, "");
+      for (const model of MODELS) {
+        const r = await fetch(`${base}/v1/messages`, {
+          method: "POST",
+          headers: { "content-type": "application/json", "x-api-key": key, "anthropic-version": "2023-06-01" },
+          body: JSON.stringify({
+            model, max_tokens: 120,
+            messages: [{ role: "user", content: [
+              { type: "image", source: { type: "base64", media_type: "image/jpeg", data: jpg.toString("base64") } },
+              { type: "text", text: `Write alt text for this photo on a church website (Christ Community Church, Omaha).${gallery ? ` It's from the SmugMug gallery "${gallery}".` : ""} One plain sentence, under 15 words, describing what's happening. No "image of" or "photo of". Don't guess names. Reply with the alt text only.` },
+            ] }],
+          }),
+        });
+        if (!r.ok) continue;
+        const j = await r.json();
+        const t = j.content?.find((c) => c.type === "text")?.text?.trim().replace(/^"|"$/g, "");
+        if (t) return t;
+      }
+    } catch {}
+  }
+  return fallbackAlt(gallery, spotTitle);
+}
+export const aiAvailable = () => Boolean(process.env.ANTHROPIC_API_KEY);
